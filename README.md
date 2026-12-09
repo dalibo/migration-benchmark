@@ -30,6 +30,9 @@ $ uv run migbench --version
 dépendances de développement installées par `uv sync`. Le style est décrit
 dans `.editorconfig`.
 
+`uv run pytest` lance les tests unitaires. La CI GitHub Actions exécute le
+lint et les tests à chaque push.
+
 
 ## Organisation
 
