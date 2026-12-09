@@ -1,0 +1,47 @@
+# Source and target databases of the benchmark.
+
+name: migbench
+
+services:
+  postgres:
+    image: postgres:18
+    environment:
+      # Disposable database, published on 127.0.0.1 only: no password.
+      POSTGRES_HOST_AUTH_METHOD: trust
+    # Fixed settings: the same for every tool and configuration. Durability
+    # stays that of a real target (fsync, synchronous_commit); WAL and
+    # checkpoints are sized so that a 10 GB load triggers no forced
+    # checkpoint.
+    command:
+      - postgres
+      - -c
+      - shared_buffers=2GB
+      - -c
+      - maintenance_work_mem=1GB
+      - -c
+      - work_mem=64MB
+      - -c
+      - max_wal_size=16GB
+      - -c
+      - checkpoint_timeout=30min
+      - -c
+      - fsync=on
+      - -c
+      - synchronous_commit=on
+      - -c
+      - full_page_writes=on
+      - -c
+      - track_io_timing=on
+      - -c
+      - log_checkpoints=on
+    shm_size: 1g
+    ports:
+      - 127.0.0.1:5432:5432
+    healthcheck:
+      # Over TCP: the temporary server run during initialization listens
+      # on the Unix socket only and must not pass for ready.
+      test: [CMD, pg_isready, --host=127.0.0.1, --username=postgres]
+      interval: 2s
+      timeout: 5s
+      retries: 30
+      start_period: 30s
