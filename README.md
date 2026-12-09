@@ -1,21 +1,21 @@
 # migbench
 
-Banc d'essai comparant des outils de migration Oracle vers PostgreSQL :
+Benchmark comparing Oracle to PostgreSQL migration tools:
 [ora2pg](https://ora2pg.darold.net/),
-[credativ-pg-migrator](https://github.com/credativ/credativ-pg-migrator) et
+[credativ-pg-migrator](https://github.com/credativ/credativ-pg-migrator) and
 PostgreSQL Migrator (pgm).
 
-Chaque outil migre le même jeu de données Oracle (`XTRA.BIG*`) vers
-PostgreSQL ; on mesure temps, ressources, erreurs et fidélité du résultat.
+Each tool migrates the same Oracle dataset (`XTRA.BIG*`) to PostgreSQL; we
+measure time, resource usage, errors and fidelity of the result.
 
 
-## Prérequis
+## Requirements
 
 - [uv](https://docs.astral.sh/uv/)
-- Docker avec Compose
+- Docker with Compose
 
 
-## Démarrage
+## Getting started
 
 ``` console
 $ uv sync
@@ -23,25 +23,25 @@ $ uv run migbench --version
 ```
 
 
-## Développement
+## Development
 
-`bin/lint` vérifie le Python (ruff) et le bash (shfmt, shellcheck) ;
-`bin/lint --fix` applique les corrections automatiques. Les outils sont des
-dépendances de développement installées par `uv sync`. Le style est décrit
-dans `.editorconfig`.
+`bin/lint` checks Python (ruff) and bash (shfmt, shellcheck);
+`bin/lint --fix` applies automatic fixes. The tools are development
+dependencies installed by `uv sync`. Code style is defined in
+`.editorconfig`.
 
-`uv run pytest` lance les tests unitaires. La CI GitHub Actions exécute le
-lint et les tests à chaque push.
+`uv run pytest` runs the unit tests. GitHub Actions CI runs lint and tests on
+every push.
 
 
-## Organisation
+## Layout
 
 ```
-compose.yaml                 Oracle Free, PostgreSQL 18, réseau bench
-src/migbench/                orchestration, vérification, rapport
-dataset/                     DDL, générateur, empreintes attendues
-images/<outil>/              image et script d'étapes de chaque outil
-configs/<outil>/<config>/    configurations par défaut et réglées
-results/                     sorties des campagnes (ignoré par git)
-tests/                       tests Python et bats
+compose.yaml                 Oracle Free, PostgreSQL 18, bench network
+src/migbench/                orchestration, verification, reporting
+dataset/                     DDL, generator, expected checksums
+images/<tool>/               image and step script for each tool
+configs/<tool>/<config>/     default and tuned configurations
+results/                     campaign outputs (ignored by git)
+tests/                       Python and bats tests
 ```
