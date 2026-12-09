@@ -5,7 +5,7 @@ Benchmark comparing Oracle to PostgreSQL migration tools:
 [credativ-pg-migrator](https://github.com/credativ/credativ-pg-migrator) and
 PostgreSQL Migrator.
 
-Each tool migrates the same Oracle dataset (`XTRA.BIG*`) to PostgreSQL; we
+Each tool migrates the same Oracle dataset (`BIGCOPY.BIG*`) to PostgreSQL; we
 measure time, resource usage, errors and fidelity of the result.
 
 
@@ -16,7 +16,7 @@ measure time, resource usage, errors and fidelity of the result.
 - jq
 
 
-## Getting started
+## Create Oracle and Postgres services
 
 ``` console
 $ docker compose up -d --wait
@@ -25,6 +25,18 @@ $ docker compose up -d --wait
 Oracle Free listens on `127.0.0.1:1521`, service `FREEPDB1`; tool containers
 reach it as `oracle` on the `bench` network. `SYSTEM` password is read from
 `secrets/oracle-password`, ignored by git.
+
+
+## Setup dataset
+
+``` console
+$ bin/dataset.sh
+```
+
+`bin/postgres-fingerprint.sh` prints the same fingerprint for a PostgreSQL
+schema. Controls depend on the PostgreSQL type of each column, so that a
+lossless conversion, such as `RAW(16)` to `uuid`, gives the same lines,
+and a lossy one does not.
 
 PostgreSQL listens on `127.0.0.1:5432` and trusts every connection; tool
 containers reach it as `postgres` on the `bench` network. Its settings are fixed in `compose.yaml`, identical for every tool.
@@ -46,7 +58,7 @@ every push.
 ```
 compose.yaml                 Oracle Free, PostgreSQL 18, bench network
 src/migbench/                orchestration, verification, reporting
-dataset/                     DDL, generator, expected checksums
+dataset/<dataset>/           DDL and generator of each dataset
 images/<tool>/               image and step script for each tool
 configs/<tool>/<config>/     default and tuned configurations
 results/                     campaign outputs (ignored by git)

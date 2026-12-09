@@ -11,6 +11,9 @@ services:
       - oracle-password
     ports:
       - 127.0.0.1:1521:1521
+    volumes:
+      # Project, to run dataset scripts with container sqlplus.
+      - .:/migbench:ro
     healthcheck:
       # Ready when FREEPDB1 is open read-write. Checks are sparse once
       # started, so as not to disturb measurements.

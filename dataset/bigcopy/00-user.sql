@@ -1,0 +1,41 @@
+-- Owner of the benchmark dataset, in FREEPDB1.
+--
+-- Run as SYSDBA, with bigcopy_password defined:
+--
+--   DEFINE bigcopy_password = "…"
+--   @00-user.sql
+--
+
+WHENEVER SQLERROR EXIT FAILURE
+SET VERIFY OFF
+
+ALTER SESSION SET CONTAINER = FREEPDB1;
+
+CREATE USER IF NOT EXISTS BIGCOPY IDENTIFIED BY "&bigcopy_password"
+  DEFAULT TABLESPACE USERS
+  QUOTA UNLIMITED ON USERS;
+
+-- Keep password in sync with the secret when the user already exists.
+ALTER USER BIGCOPY IDENTIFIED BY "&bigcopy_password";
+
+GRANT CONNECT, RESOURCE TO BIGCOPY;
+
+-- The generator hashes with DBMS_CRYPTO.HASH.
+GRANT EXECUTE ON SYS.DBMS_CRYPTO TO BIGCOPY;
+
+-- PostgreSQL Migrator inspection, as documented in pg_migrate
+-- docs/references/requirements.md. Without DBA_USERS, inspect panics on
+-- missing owner role; without DBA_SEGMENTS, it lacks table statistics.
+GRANT SELECT ON SYS.V_$INSTANCE TO BIGCOPY;
+GRANT SELECT ON SYS.V_$PARAMETER TO BIGCOPY;
+GRANT SELECT ON SYS.DBA_JOBS TO BIGCOPY;
+GRANT SELECT ON SYS.DBA_RGROUP TO BIGCOPY;
+GRANT SELECT ON SYS.DBA_SEGMENTS TO BIGCOPY;
+GRANT SELECT ON SYS.DBA_TRIGGERS TO BIGCOPY;
+GRANT SELECT ON SYS.DBA_ROLES TO BIGCOPY;
+GRANT SELECT ON SYS.DBA_ROLE_PRIVS TO BIGCOPY;
+GRANT SELECT ON SYS.DBA_SYS_PRIVS TO BIGCOPY;
+GRANT SELECT ON SYS.DBA_USERS TO BIGCOPY;
+
+-- ora2pg reads current SCN to export data at a fixed point in time.
+GRANT SELECT ON SYS.V_$DATABASE TO BIGCOPY;
