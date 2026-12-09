@@ -3,6 +3,24 @@
 name: migbench
 
 services:
+  oracle:
+    image: gvenzl/oracle-free:23-slim
+    environment:
+      ORACLE_PASSWORD_FILE: /run/secrets/oracle-password
+    secrets:
+      - oracle-password
+    ports:
+      - 127.0.0.1:1521:1521
+    healthcheck:
+      # Ready when FREEPDB1 is open read-write. Checks are sparse once
+      # started, so as not to disturb measurements.
+      test: [CMD, healthcheck.sh]
+      interval: 1m
+      timeout: 30s
+      retries: 3
+      start_period: 10m
+      start_interval: 5s
+
   postgres:
     image: postgres:18
     environment:
@@ -45,3 +63,7 @@ services:
       timeout: 5s
       retries: 30
       start_period: 30s
+
+secrets:
+  oracle-password:
+    file: secrets/oracle-password

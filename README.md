@@ -19,10 +19,12 @@ measure time, resource usage, errors and fidelity of the result.
 ## Getting started
 
 ``` console
-$ uv sync
-$ uv run migbench --version
 $ docker compose up -d --wait
 ```
+
+Oracle Free listens on `127.0.0.1:1521`, service `FREEPDB1`; tool containers
+reach it as `oracle` on the `bench` network. `SYSTEM` password is read from
+`secrets/oracle-password`, ignored by git.
 
 PostgreSQL listens on `127.0.0.1:5432` and trusts every connection; tool
 containers reach it as `postgres` on the `bench` network. Its settings are fixed in `compose.yaml`, identical for every tool.
