@@ -70,6 +70,19 @@ services:
       retries: 30
       start_period: 30s
 
+  pg_migrate:
+    profiles: ["tools"]
+    image: migbench/pg_migrate
+    build:
+      context: tools/pg_migrate
+      args:
+        VERSION: "1.5.0-alpha.2"
+    volumes:
+      - .:/migbench:ro
+      - ./tools/pg_migrate:/migtool:ro
+      - ./secrets/oracle-password:/run/secrets/oracle-password:ro
+    working_dir: /work
+
 secrets:
   oracle-password:
     file: secrets/oracle-password

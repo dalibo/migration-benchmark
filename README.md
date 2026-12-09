@@ -33,44 +33,18 @@ reach it as `oracle` on the `bench` network. `SYSTEM` password is read from
 $ bin/dataset.sh
 ```
 
-`bin/postgres-fingerprint.sh` prints the same fingerprint for a PostgreSQL
-schema. Controls depend on the PostgreSQL type of each column, so that a
-lossless conversion, such as `RAW(16)` to `uuid`, gives the same lines,
-and a lossy one does not.
+## Build tools
 
 ``` console
-$ docker compose exec -T -u postgres -e PGDATABASE=postgres -e PGSCHEMA=bench postgres /migbench/bin/postgres-fingerprint.sh > postgres.txt
-$ diff oracle.txt postgres.txt
+$ docker compose build pg_migrate
 ```
 
-`bin/postgres-fingerprint.sh` prints the same fingerprint for a PostgreSQL
-schema. Controls depend on the PostgreSQL type of each column, so that a
-lossless conversion, such as `RAW(16)` to `uuid`, gives the same lines,
-and a lossy one does not.
-
-PostgreSQL listens on `127.0.0.1:5432` and trusts every connection; tool
-containers reach it as `postgres` on the `bench` network. Its settings are fixed in `compose.yaml`, identical for every tool.
+Images pin tool version in a build argument, also exposed as labels, and
+run as an unprivileged user in an empty `/work` directory.
 
 
-## Development
+## Run benchmark
 
-`bin/lint` checks Python (ruff) and bash (shfmt, shellcheck);
-`bin/lint --fix` applies automatic fixes. The tools are development
-dependencies installed by `uv sync`. Code style is defined in
-`.editorconfig`.
-
-`uv run pytest` runs the unit tests. GitHub Actions CI runs lint and tests on
-every push.
-
-
-## Layout
-
-```
-compose.yaml                 Oracle Free, PostgreSQL 18, bench network
-src/migbench/                orchestration, verification, reporting
-dataset/<dataset>/           DDL and generator of each dataset
-images/<tool>/               image and step script for each tool
-configs/<tool>/<config>/     default and tuned configurations
-results/                     campaign outputs (ignored by git)
-tests/                       Python and bats tests
+``` console
+$ bin/run-tool.sh pg_migrate
 ```
