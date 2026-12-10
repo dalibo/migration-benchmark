@@ -24,7 +24,7 @@ measure time, resource usage, errors and fidelity of the result.
 
 - Start databases: `docker compose up -d --wait`
 - Generate dataset: `bin/dataset.sh`
-- Build tools images: `docker compose build ora2pg pg_migrate`
+- Build tools images: `docker compose build ora2pg credativ pg_migrate`
 - Run benchmark: `bin/benchmark.sh`
 
 `results/` holds all results.

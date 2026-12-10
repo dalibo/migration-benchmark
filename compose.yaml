@@ -83,6 +83,21 @@ services:
       - ./secrets/oracle-password:/run/secrets/oracle-password:ro
     working_dir: /work
 
+  credativ:
+    profiles: ["tools"]
+    image: migbench/credativ
+    mem_limit: 4g
+    memswap_limit: 4g
+    build:
+      context: tools/credativ
+      args:
+        VERSION: "0.16.0"
+    volumes:
+      - .:/migbench:ro
+      - ./tools/credativ:/migtool:ro
+      - ./secrets/oracle-password:/run/secrets/oracle-password:ro
+    working_dir: /work
+
   pg_migrate:
     profiles: ["tools"]
     image: migbench/pg_migrate
