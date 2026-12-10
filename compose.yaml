@@ -58,6 +58,9 @@ services:
     shm_size: 1g
     ports:
       - 127.0.0.1:5432:5432
+    volumes:
+      # Project, to run fingerprint scripts with container psql.
+      - .:/migbench:ro
     healthcheck:
       # Over TCP: the temporary server run during initialization listens
       # on the Unix socket only and must not pass for ready.

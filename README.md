@@ -38,6 +38,16 @@ schema. Controls depend on the PostgreSQL type of each column, so that a
 lossless conversion, such as `RAW(16)` to `uuid`, gives the same lines,
 and a lossy one does not.
 
+``` console
+$ docker compose exec -T -u postgres -e PGDATABASE=postgres -e PGSCHEMA=bench postgres /migbench/bin/postgres-fingerprint.sh > postgres.txt
+$ diff oracle.txt postgres.txt
+```
+
+`bin/postgres-fingerprint.sh` prints the same fingerprint for a PostgreSQL
+schema. Controls depend on the PostgreSQL type of each column, so that a
+lossless conversion, such as `RAW(16)` to `uuid`, gives the same lines,
+and a lossy one does not.
+
 PostgreSQL listens on `127.0.0.1:5432` and trusts every connection; tool
 containers reach it as `postgres` on the `bench` network. Its settings are fixed in `compose.yaml`, identical for every tool.
 
