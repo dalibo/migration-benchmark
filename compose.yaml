@@ -70,6 +70,19 @@ services:
       retries: 30
       start_period: 30s
 
+  ora2pg:
+    profiles: ["tools"]
+    image: migbench/ora2pg
+    build:
+      context: tools/ora2pg
+      args:
+        VERSION: "25.0"
+    volumes:
+      - .:/migbench:ro
+      - ./tools/ora2pg:/migtool:ro
+      - ./secrets/oracle-password:/run/secrets/oracle-password:ro
+    working_dir: /work
+
   pg_migrate:
     profiles: ["tools"]
     image: migbench/pg_migrate

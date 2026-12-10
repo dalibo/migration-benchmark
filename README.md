@@ -36,15 +36,12 @@ $ bin/dataset.sh
 ## Build tools
 
 ``` console
-$ docker compose build pg_migrate
+$ docker compose build ora2pg pg_migrate
 ```
-
-Images pin tool version in a build argument, also exposed as labels, and
-run as an unprivileged user in an empty `/work` directory.
-
 
 ## Run benchmark
 
 ``` console
 $ bin/run-tool.sh pg_migrate
+$ bin/run-tool.sh ora2pg
 ```
