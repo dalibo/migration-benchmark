@@ -14,34 +14,17 @@ measure time, resource usage, errors and fidelity of the result.
 - Docker with Compose
 - bash
 - jq
+- sqlplus
+- psql
+- 30G of disk
+- 8G of RAM
+- Up to 2 hours.
 
+## Quickstart
 
-## Create Oracle and Postgres services
+- Start databases: `docker compose up -d --wait`
+- Generate dataset: `bin/dataset.sh`
+- Build tools images: `docker compose build ora2pg pg_migrate`
+- Run benchmark: `bin/benchmark.sh`
 
-``` console
-$ docker compose up -d --wait
-```
-
-Oracle Free listens on `127.0.0.1:1521`, service `FREEPDB1`; tool containers
-reach it as `oracle` on the `bench` network. `SYSTEM` password is read from
-`secrets/oracle-password`, ignored by git.
-
-
-## Setup dataset
-
-``` console
-$ bin/dataset.sh
-```
-
-## Build tools
-
-``` console
-$ docker compose build ora2pg pg_migrate
-```
-
-## Run benchmark
-
-``` console
-$ bin/run-tool.sh pg_migrate
-$ bin/run-tool.sh ora2pg
-```
+`results/` holds all results.
