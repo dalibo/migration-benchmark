@@ -28,3 +28,15 @@ measure time, resource usage, errors and fidelity of the result.
 - Run benchmark: `bin/benchmark.sh`
 
 `results/` holds all results.
+
+
+## Contributing
+
+We welcome contribution for fairer benchmarking:
+
+- new migration tool
+- tool tweaking
+- new metrics
+- improve dataset or new dataset
+
+Feel free to get in touch via a GitHub issue or pull request.
