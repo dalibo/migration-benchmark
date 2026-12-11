@@ -25,14 +25,15 @@ LABEL org.opencontainers.image.title="migbench pg_migrate" \
 	org.opencontainers.image.source="https://postgresql-migrator.readthedocs.io" \
 	migbench.tool="pg_migrate" \
 	migbench.tool.version="${PGM_VERSION}"
-# GNU time measures the tool, until bench-measure wraps it.
+# GNU time measures the tool, until bench-measure wraps it. jq builds
+# idiomatisms.json in migrate.sh.
 RUN --mount=type=bind,from=fetch,source=/tmp/pgm/pg-migrate.deb,target=/tmp/pg-migrate.deb \
 	apt-get update \
-	&& apt-get install --yes --no-install-recommends time /tmp/pg-migrate.deb \
+	&& apt-get install --yes --no-install-recommends jq time /tmp/pg-migrate.deb \
 	&& rm -rf /var/lib/apt/lists/*
 # Fail build on a wrong version or a missing tool. pg_migrate prints its
 # version on stderr.
 RUN pg_migrate --version 2>&1 | grep --fixed-strings "v${PGM_VERSION}" \
-	&& /usr/bin/time --version
+	&& /usr/bin/time --version && jq --version
 RUN useradd --create-home --shell /bin/bash migbench
 USER migbench
