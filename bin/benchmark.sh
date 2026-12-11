@@ -42,7 +42,7 @@ shopt -s inherit_errexit
 cd "$(dirname "$0")/.."
 here=bin
 results=results
-runs="${MIGBENCH_RUNS:-3}"
+runs="${MIGBENCH_RUNS:-6}"
 
 log() {
 	printf '%s %s\n' "$(date +%T)" "$*" >&2
