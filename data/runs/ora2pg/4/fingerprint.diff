@@ -1,0 +1,86 @@
+--- results/source-fingerprint.txt	2026-12-10 12:15:27.980149386 +0100
++++ results/runs/ora2pg/4/postgres.txt	2026-12-11 15:39:15.142840948 +0100
+@@ -1,7 +1,7 @@
+ bigblobs pk id
+ bigblobs rows 1250
+-bigblobs.content hash 748458532601279138389
+-bigblobs.content length 2695292491
++bigblobs.content hash 741452120642691068121
++bigblobs.content length 1017343989
+ bigblobs.content notnull true
+ bigblobs.content nulls 0
+ bigblobs.content_size avg 2156233.9928
+@@ -29,7 +29,7 @@
+ bigblobs.name nulls 0
+ bigclobs pk id
+ bigclobs rows 2000
+-bigclobs.body hash 1112144964072719339916
++bigclobs.body hash 1132860931549551123166
+ bigclobs.body notnull true
+ bigclobs.body nulls 0
+ bigclobs.id avg 1000.5
+@@ -43,14 +43,14 @@
+ meanrows.address length 26311112
+ meanrows.address notnull false
+ meanrows.address nulls 200000
+-meanrows.bd avg 716004000
+-meanrows.bd max 1431650000
+-meanrows.bd min 1660.67
++meanrows.bd avg 716004233.358038
++meanrows.bd max 1431653080.3333333
++meanrows.bd min 1660.6666666666667
+ meanrows.bd notnull false
+ meanrows.bd nulls 76923
+-meanrows.bf avg 71429.8
++meanrows.bf avg 71429.825342
+ meanrows.bf max 142857
+-meanrows.bf min 0.142857
++meanrows.bf min 0.142857149
+ meanrows.bf notnull false
+ meanrows.bf nulls 0
+ meanrows.bigstr0 hash 115380519513075696478473
+@@ -142,14 +142,14 @@
+ meanrows.note hash 115434294692151185952416
+ meanrows.note notnull false
+ meanrows.note nulls 800000
+-meanrows.ts hash 576566112317940892270826
+-meanrows.ts max 2024-12-31T22:39:31.755498
+-meanrows.ts min 2000-01-01T00:25:12.349534
++meanrows.ts hash 576210126357573558025771
++meanrows.ts max 2024-12-31T22:39:31.000000
++meanrows.ts min 2000-01-01T00:25:12.000000
+ meanrows.ts notnull false
+ meanrows.ts nulls 0
+-meanrows.ts3 hash 511974166375627962356904
+-meanrows.ts3 max 2020-01-02T03:46:39.996000
+-meanrows.ts3 min 2020-01-01T00:00:00.061000
++meanrows.ts3 hash 512897945745029442437264
++meanrows.ts3 max 2020-01-02T03:46:39.000000
++meanrows.ts3 min 2020-01-01T00:00:00.000000
+ meanrows.ts3 notnull false
+ meanrows.ts3 nulls 111111
+ meanrows.tsltz hash 576603949327298110623213
+@@ -202,9 +202,9 @@
+ smallrows.reference length 70000000
+ smallrows.reference notnull true
+ smallrows.reference nulls 0
+-smallrows.shipped hash 2307810287086862031766989
+-smallrows.shipped max 2023-09-21T10:35:40.019000
+-smallrows.shipped min 2010-01-01T03:23:30.241000
++smallrows.shipped hash 2307620507982772477543720
++smallrows.shipped max 2023-09-21T10:35:40.000000
++smallrows.shipped min 2010-01-01T03:23:30.000000
+ smallrows.shipped notnull false
+ smallrows.shipped nulls 998553
+ smallrows.status hash 2882593664335403333649756
+@@ -221,8 +221,8 @@
+ smallrows.unit_price min 0
+ smallrows.unit_price notnull true
+ smallrows.unit_price nulls 0
+-smallrows.weight avg 500.006
+-smallrows.weight max 999.999
++smallrows.weight avg 500.006112
++smallrows.weight max 999.99900000000002
+ smallrows.weight min 0
+ smallrows.weight notnull false
+ smallrows.weight nulls 0

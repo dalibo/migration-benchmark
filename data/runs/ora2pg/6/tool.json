@@ -1,0 +1,5 @@
+{
+  "org.opencontainers.image.description": "ora2pg for migbench",
+  "org.opencontainers.image.title": "migbench ora2pg",
+  "org.opencontainers.image.version": "25.0"
+}

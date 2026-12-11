@@ -1,0 +1,5 @@
+{
+  "org.opencontainers.image.description": "credativ-pg-migrator for migbench",
+  "org.opencontainers.image.title": "migbench credativ",
+  "org.opencontainers.image.version": "0.16.0"
+}

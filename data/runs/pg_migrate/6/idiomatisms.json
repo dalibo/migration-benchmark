@@ -1,0 +1,5 @@
+{
+  "large datatype: BLOB": 1,
+  "large datatype: CLOB": 2,
+  "missing precision": 1
+}

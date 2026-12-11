@@ -1,6 +1,6 @@
- Container migbench-pg_migrate-run-67dbcee41d07 Creating 
- Container migbench-pg_migrate-run-67dbcee41d07 Created 
+ Container migbench-pg_migrate-run-7b2e35d0f491 Creating 
+ Container migbench-pg_migrate-run-7b2e35d0f491 Created 
 + rm -rf project
 + pg_migrate init --source=oracle://BIGCOPY:M1gB3nch@oracle:1521/FREEPDB1 --target=postgresql://postgres@postgres:5432/migbench project
-time=2026-12-11T09:24:43.059Z level=INFO msg="Initialized migration project." source="Oracle AI Database 26ai Free" version=23.0.0.0.0 path=/work/project
-time=2026-12-11T09:24:43.059Z level=INFO msg="Inspect source catalog using pg_migrate inspect."
+time=2026-12-11T14:00:23.767Z level=INFO msg="Initialized migration project." source="Oracle AI Database 26ai Free" version=23.0.0.0.0 path=/work/project
+time=2026-12-11T14:00:23.767Z level=INFO msg="Inspect source catalog using pg_migrate inspect."

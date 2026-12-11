@@ -1,0 +1,6 @@
+{
+  "org.opencontainers.image.description": "PostgreSQL Migrator for migbench",
+  "org.opencontainers.image.source": "https://postgresql-migrator.readthedocs.io",
+  "org.opencontainers.image.title": "migbench pg_migrate",
+  "org.opencontainers.image.version": "1.5.0"
+}

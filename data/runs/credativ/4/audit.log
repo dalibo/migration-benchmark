@@ -1,0 +1,175 @@
+ Container migbench-credativ-run-b3e1512895ce Creating 
+ Container migbench-credativ-run-b3e1512895ce Created 
+2026-12-11 14:20:57,037: [INFO] Database Migration Tool credativ-pg-migrator, version: 0.16.0
+2026-12-11 14:20:57,037: [INFO] Commmand line parameters:
+2026-12-11 14:20:57,037: [INFO] log_level              = INFO
+2026-12-11 14:20:57,037: [INFO] dry_run                = True
+2026-12-11 14:20:57,037: [INFO] config                 = config.yaml
+2026-12-11 14:20:57,037: [INFO] log                    = audit.log
+2026-12-11 14:20:57,037: [INFO] resume (after crash)   = False
+2026-12-11 14:20:57,038: [INFO] drop_unfinished_tables = False
+2026-12-11 14:20:57,038: [INFO] validate               = False
+2026-12-11 14:20:57,038: [INFO] convert_queries        = False
+2026-12-11 14:20:57,038: [INFO] ignore_config_schema_errors = False
+2026-12-11 14:20:57,038: [INFO] Starting configuration parser...
+2026-12-11 14:20:57,038: [INFO] config_parser: load_config: Working directory: /work/project
+2026-12-11 14:20:57,038: [INFO] config_parser: load_config: Loading configuration from config.yaml
+2026-12-11 14:20:57,097: [INFO] config_parser: check_config_against_schema: the configuration matches the schema.
+2026-12-11 14:20:57,097: [INFO] Starting planner...
+2026-12-11 14:20:57,183: [INFO] postgresql_connector: prepare_session_settings: Session settings of the target database: SET maintenance_work_mem = '1GB';
+2026-12-11 14:20:57,190: [INFO] planner: pre_planning: Running pre-planning actions...
+2026-12-11 14:20:57,232: [INFO] planner: check_database_connection: Connection to Source Database is OK.
+2026-12-11 14:20:57,238: [INFO] planner: check_database_connection: Connection to Target Database is OK.
+2026-12-11 14:20:57,244: [INFO] planner: pre_planning: Dropping target schema 'bigcopy'...
+2026-12-11 14:20:57,245: [INFO] planner: run_pre_migration_script: No pre-migration script specified.
+2026-12-11 14:20:57,245: [INFO] planner: pre_planning: Creating migration plan...
+2026-12-11 14:20:57,431: [INFO] planner: pre_planning: Pre-planning part done successfully.
+2026-12-11 14:20:57,431: [INFO] planner: run_premigration_analysis: Running pre-migration analysis...
+2026-12-11 14:20:57,468: [INFO] planner: run_premigration_analysis: ***** Source database *****
+2026-12-11 14:20:57,471: [INFO] planner: run_premigration_analysis: Version: [('Oracle AI Database 26ai Free Release 23.26.4.0.0 - Develop, Learn, and Run for Free', 'Oracle AI Database 26ai Free Release 23.26.4.0.0 - Develop, Learn, and Run for Free\nVersion 23.26.4.0.0', 'Oracle AI Database 26ai Free Release 23.26.4.0.0 - Develop, Learn, and Run for Free', 0)]
+2026-12-11 14:20:57,506: [WARNING] oracle_connector: get_database_size: Could not determine database size (DBA_DATA_FILES may require DBA privileges): ORA-00942: table or view "SYS"."DBA_DATA_FILES" does not exist
+2026-12-11 14:20:57,507: [INFO] planner: run_premigration_analysis: Size: None
+2026-12-11 14:20:57,644: [INFO] planner: run_premigration_analysis: Top tables in source database (by various metrics):
+2026-12-11 14:20:57,644: [INFO] planner: run_premigration_analysis: Top tables by by_rows:
+2026-12-11 14:20:57,644: [INFO] planner: run_premigration_analysis: # | Owner   | Table Name |      Rows | Row Size | Table Size | FK | Date/Time Columns | PK Columns | RowID | Ref FK
+2026-12-11 14:20:57,644: [INFO] planner: run_premigration_analysis: 1 | BIGCOPY | SMALLROWS  | 5,000,000 |      432 |            |    |                   |            |       |       
+2026-12-11 14:20:57,644: [INFO] planner: run_premigration_analysis: 2 | BIGCOPY | MEANROWS   | 1,000,000 |    2,752 |            |    |                   |            |       |       
+2026-12-11 14:20:57,644: [INFO] planner: run_premigration_analysis: 3 | BIGCOPY | BIGCLOBS   |     2,000 |     0.19 |            |    |                   |            |       |       
+2026-12-11 14:20:57,644: [INFO] planner: run_premigration_analysis: 4 | BIGCOPY | BIGBLOBS   |     1,250 |     0.19 |            |    |                   |            |       |       
+2026-12-11 14:20:57,644: [INFO] planner: run_premigration_analysis: Top tables by by_size:
+2026-12-11 14:20:57,644: [INFO] planner: run_premigration_analysis: # | Owner | Table Name | Size | Rows | Row Size | FK | Date/Time Columns | PK Columns | RowID | Ref FK
+2026-12-11 14:20:57,645: [INFO] planner: run_premigration_analysis: Top tables by by_columns:
+2026-12-11 14:20:57,645: [INFO] planner: run_premigration_analysis: # | Owner | Table Name | Columns | Rows | Row Size | Table Size | FK | Date/Time Columns | PK Columns | RowID | Ref FK
+2026-12-11 14:20:57,645: [INFO] planner: run_premigration_analysis: Top tables by by_indexes:
+2026-12-11 14:20:57,645: [INFO] planner: run_premigration_analysis: # | Owner | Table Name | Indexes | Rows | Row Size | Table Size | FK | Date/Time Columns | PK Columns | RowID | Ref FK
+2026-12-11 14:20:57,645: [INFO] planner: run_premigration_analysis: Top tables by by_constraints:
+2026-12-11 14:20:57,645: [INFO] planner: run_premigration_analysis: # | Owner | Table Name | Type | Constraints | Rows | Row Size | Table Size | Date/Time Columns | PK Columns | RowID | Ref FK
+2026-12-11 14:20:57,699: [INFO] planner: run_premigration_analysis: Top foreign key dependencies in source database:
+2026-12-11 14:20:57,699: [INFO] planner: run_premigration_analysis: No foreign key dependencies found in source database.
+2026-12-11 14:20:57,699: [INFO] planner: run_premigration_analysis: ***** Target database *****
+2026-12-11 14:20:57,704: [INFO] planner: run_premigration_analysis: Version: PostgreSQL 18.7 (Debian 18.7-1.pgdg13+5) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+2026-12-11 14:20:57,758: [INFO] planner: check_target_capabilities: Source schema BIGCOPY has 0 generated (computed/virtual) columns.
+2026-12-11 14:20:57,772: [INFO] planner: check_extensions: The source database reports no extensions - nothing to check.
+2026-12-11 14:20:57,816: [INFO] planner: check_extensions: The objects selected for migration do not depend on any extension.
+2026-12-11 14:20:57,816: [INFO] planner: run_premigration_analysis: Pre-migration analysis completed successfully.
+2026-12-11 14:20:57,818: [INFO] planner: stdwf_prepare_collations: Preparing collations...
+2026-12-11 14:20:57,818: [INFO] planner: stdwf_prepare_collations: No collations found.
+2026-12-11 14:20:57,818: [INFO] planner: stdwf_prepare_text_search: Preparing full text search objects...
+2026-12-11 14:20:57,818: [INFO] planner: stdwf_prepare_text_search: No full text search objects found.
+2026-12-11 14:20:57,818: [INFO] planner: stdwf_prepare_domains: Preparing domains...
+2026-12-11 14:20:57,852: [INFO] planner: stdwf_prepare_domains: No domains found in the source.
+2026-12-11 14:20:57,852: [INFO] planner: stdwf_prepare_user_defined_types: Preparing user defined types...
+2026-12-11 14:20:57,888: [INFO] planner: stdwf_prepare_user_defined_types: No user defined types found in the source.
+2026-12-11 14:20:57,888: [INFO] planner: stdwf_prepare_defaults: Preparing defaults...
+2026-12-11 14:20:57,888: [INFO] planner: stdwf_prepare_defaults: No defaults found.
+2026-12-11 14:20:57,888: [INFO] planner: stdwf_prepare_aliases: Preparing aliases...
+2026-12-11 14:20:57,888: [INFO] planner: stdwf_prepare_aliases: Processing aliases...
+2026-12-11 14:20:57,927: [INFO] planner: stdwf_prepare_aliases: No aliases found.
+2026-12-11 14:20:57,927: [INFO] planner: stdwf_prepare_aliases: Aliases processing completed.
+2026-12-11 14:20:57,927: [INFO] planner: stdwf_prepare_sequences: Preparing sequences...
+2026-12-11 14:20:57,959: [INFO] planner: stdwf_prepare_sequences: Sequences processed successfully.
+2026-12-11 14:20:57,959: [INFO] planner: stdwf_prepare_tables: Preparing tables...
+2026-12-11 14:20:58,007: [INFO] planner: stdwf_prepare_tables: Processing table (1/4): BIGBLOBS
+2026-12-11 14:20:58,395: [INFO] planner: stdwf_prepare_tables: Counting rows in source table BIGBLOBS...
+2026-12-11 14:20:58,440: [INFO] planner: stdwf_prepare_tables: Source table BIGBLOBS has 1250 total rows (1250 limited).
+2026-12-11 14:20:58,674: [INFO] planner: stdwf_prepare_tables: No constraints found for table BIGBLOBS.
+2026-12-11 14:20:58,682: [INFO] planner: stdwf_prepare_tables: No triggers found for table BIGBLOBS.
+2026-12-11 14:20:58,682: [INFO] planner: stdwf_prepare_tables: Table BIGBLOBS processed successfully.
+2026-12-11 14:20:58,682: [INFO] planner: stdwf_prepare_tables: Processing table (2/4): BIGCLOBS
+2026-12-11 14:20:59,034: [INFO] planner: stdwf_prepare_tables: Counting rows in source table BIGCLOBS...
+2026-12-11 14:20:59,084: [INFO] planner: stdwf_prepare_tables: Source table BIGCLOBS has 2000 total rows (2000 limited).
+2026-12-11 14:20:59,330: [INFO] planner: stdwf_prepare_tables: No constraints found for table BIGCLOBS.
+2026-12-11 14:20:59,336: [INFO] planner: stdwf_prepare_tables: No triggers found for table BIGCLOBS.
+2026-12-11 14:20:59,337: [INFO] planner: stdwf_prepare_tables: Table BIGCLOBS processed successfully.
+2026-12-11 14:20:59,337: [INFO] planner: stdwf_prepare_tables: Processing table (3/4): MEANROWS
+2026-12-11 14:20:59,728: [INFO] planner: convert_table_columns: Column TS3 - unknown data type: TIMESTAMP(3) - checking column_type...
+2026-12-11 14:20:59,728: [INFO] planner: convert_table_columns: Column TS3 - unknown column type: TIMESTAMP(3) - checking basic_data_type...
+2026-12-11 14:20:59,733: [INFO] planner: stdwf_prepare_tables: Counting rows in source table MEANROWS...
+2026-12-11 14:20:59,831: [INFO] planner: stdwf_prepare_tables: Source table MEANROWS has 1000000 total rows (1000000 limited).
+2026-12-11 14:21:00,069: [INFO] planner: stdwf_prepare_tables: No constraints found for table MEANROWS.
+2026-12-11 14:21:00,075: [INFO] planner: stdwf_prepare_tables: No triggers found for table MEANROWS.
+2026-12-11 14:21:00,075: [INFO] planner: stdwf_prepare_tables: Table MEANROWS processed successfully.
+2026-12-11 14:21:00,075: [INFO] planner: stdwf_prepare_tables: Processing table (4/4): SMALLROWS
+2026-12-11 14:21:00,405: [INFO] planner: stdwf_prepare_tables: Counting rows in source table SMALLROWS...
+2026-12-11 14:21:00,678: [INFO] planner: stdwf_prepare_tables: Source table SMALLROWS has 5000000 total rows (5000000 limited).
+2026-12-11 14:21:00,906: [INFO] planner: stdwf_prepare_tables: No constraints found for table SMALLROWS.
+2026-12-11 14:21:00,912: [INFO] planner: stdwf_prepare_tables: No triggers found for table SMALLROWS.
+2026-12-11 14:21:00,912: [INFO] planner: stdwf_prepare_tables: Table SMALLROWS processed successfully.
+2026-12-11 14:21:00,912: [INFO] planner: stdwf_prepare_tables: all 4 tables selected for migration.
+2026-12-11 14:21:00,912: [INFO] planner: stdwf_ensure_parent_fk_indexes: Checking Foreign Key constraints for missing parent table unique indexes...
+2026-12-11 14:21:00,913: [INFO] planner: stdwf_sync_fk_column_types: Synchronizing Foreign Key child column data types with parent columns...
+2026-12-11 14:21:00,913: [INFO] planner: stdwf_prepare_data_sources: Preparing data sources...
+2026-12-11 14:21:00,913: [INFO] planner: stdwf_prepare_data_sources: No settings for database export found. Migrator will use source tables as data sources.
+2026-12-11 14:21:00,914: [INFO] planner: stdwf_prepare_views: Preparing views...
+2026-12-11 14:21:00,914: [INFO] planner: stdwf_prepare_views: Processing views...
+2026-12-11 14:21:00,965: [INFO] planner: stdwf_prepare_views: Views processed successfully.
+2026-12-11 14:21:00,966: [INFO] planner: stdwf_prepare_views: Views processed successfully.
+2026-12-11 14:21:00,971: [INFO] planner: check_target_name_collisions: names_case_handling is 'lower' and no two names of the source become one in the target.
+2026-12-11 14:21:00,973: [INFO] planner: create_plan: phase done successfully.
+2026-12-11 14:21:00,975: [INFO] Starting orchestrator...
+2026-12-11 14:21:00,985: [INFO] postgresql_connector: prepare_session_settings: Session settings of the target database: SET maintenance_work_mem = '1GB';
+2026-12-11 14:21:00,992: [INFO] orchestrator: run: Standard workflow
+2026-12-11 14:21:00,992: [INFO] orchestrator: run: Starting Orchestrator...
+2026-12-11 14:21:00,993: [INFO] orchestrator: run_create_collations: Migrating collations.
+2026-12-11 14:21:00,994: [INFO] orchestrator: run_create_collations: No collations found to migrate.
+2026-12-11 14:21:00,997: [INFO] orchestrator: run_create_text_search_objects: Migrating full text search objects.
+2026-12-11 14:21:00,998: [INFO] orchestrator: run_create_text_search_objects: No full text search objects found to migrate.
+2026-12-11 14:21:01,000: [INFO] orchestrator: run_create_domains: Migrating domains.
+2026-12-11 14:21:01,001: [INFO] orchestrator: run_create_domains: No domains found to migrate.
+2026-12-11 14:21:01,003: [INFO] orchestrator: run_create_user_defined_types: Migrating user defined types.
+2026-12-11 14:21:01,004: [INFO] orchestrator: run_create_user_defined_types: No user defined types found to migrate.
+2026-12-11 14:21:01,005: [INFO] orchestrator: run: Dry run mode enabled. No data migration performed.
+2026-12-11 14:21:01,005: [INFO] orchestrator: run: Orchestration complete.
+2026-12-11 14:21:01,012: [INFO] 
+================================================================================
+                       CREDATIV PG-MIGRATOR SUMMARY                             
+================================================================================
+
+[ DATABASE CONTEXT ]
+Source: FREEPDB1, schema: BIGCOPY (oracle)
+Target: migbench, schema: bigcopy (postgresql)
+Workflow: standard
+
+! DRY RUN MODE ENABLED - NO MIGRATION PERFORMED !
+
+[ TIMING & EXECUTION PROFILES ]
+--------------------------------------------------------------------------------------------------------------
+Phase / Step                                 | Duration       | Start      | Result
+--------------------------------------------------------------------------------------------------------------
+Planner                                      | 0:00:03.56     | 14:20:57   | OK
+  Standard workflow                          | 0:00:03.15     | 14:20:57   | OK
+Orchestrator                                 | 0:00:00.01     | 14:21:00   | OK
+  collations migration                       | 0:00:00.00     | 14:21:00   | OK
+  text search objects migration              | 0:00:00.00     | 14:21:00   | OK
+  domains migration                          | 0:00:00.00     | 14:21:01   | OK
+  user defined types migration               | 0:00:00.00     | 14:21:01   | OK
+
+[ OBJECTS MIGRATION RESULTS ]
+--------------------------------------------------------------------------------
+Object Type              | Source | Success | Failed | Details
+--------------------------------------------------------------------------------
+Collations               |      0 |       0 |      0 | 
+Text Search Objects      |      0 |       0 |      0 | 
+User Defined Types       |      0 |       0 |      0 | 
+Domains                  |      0 |       0 |      0 | 
+Sequences                |      0 |       0 |      0 | 
+Tables                   |      4 |       0 |      0 | Empty: 0, With Data: 4
+Table Partitions         |      0 |       0 |      0 | 
+Columns                  |      0 |       0 |      0 | 
+Altered Columns          |      5 |       - |      - | 
+Indexes                  |      4 |       0 |      0 | 
+Constraints              |      0 |       0 |      0 | 
+Functions / Procedures   |      0 |       0 |      0 | 
+Triggers                 |      0 |       0 |      0 | 
+Views                    |      0 |       0 |      0 | 
+Aliases                  |      0 |       0 |      0 | 
+Comments                 |      0 |       - |      - | 
+
+[ DATA MIGRATION RESULTS ]
+--------------------------------------------------------------------------------
+No data migration executed in this run.
+
+TOTAL ERRORS IN MIGRATION: 0
+================================================================================
+2026-12-11 14:21:01,012: [INFO] Database Migration Tool credativ-pg-migrator, version: 0.16.0
+2026-12-11 14:21:01,012: [INFO] Migration Done

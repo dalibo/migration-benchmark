@@ -1,0 +1,65 @@
+--- results/source-fingerprint.txt	2026-12-10 12:15:27.980149386 +0100
++++ results/runs/credativ/5/postgres.txt	2026-12-11 16:02:03.927234766 +0100
+@@ -9,9 +9,9 @@
+ bigblobs.content_size min 524742
+ bigblobs.content_size notnull true
+ bigblobs.content_size nulls 0
+-bigblobs.created hash 693799457421953784723
+-bigblobs.created max 2023-09-09T04:05:49.000000
+-bigblobs.created min 2010-01-03T01:51:39.000000
++bigblobs.created hash 722328707486056745864
++bigblobs.created max 2023-09-09T00:00:00.000000
++bigblobs.created min 2010-01-03T00:00:00.000000
+ bigblobs.created notnull true
+ bigblobs.created nulls 0
+ bigblobs.id avg 625.5
+@@ -65,9 +65,9 @@
+ meanrows.code length 4889000
+ meanrows.code notnull false
+ meanrows.code nulls 0
+-meanrows.d hash 577325436375409069449772
+-meanrows.d max 2024-12-31T23:52:59.000000
+-meanrows.d min 2000-01-01T00:25:20.000000
++meanrows.d hash 576411884104093568721754
++meanrows.d max 2024-12-31T00:00:00.000000
++meanrows.d min 2000-01-01T00:00:00.000000
+ meanrows.d notnull false
+ meanrows.d nulls 0
+ meanrows.descr hash 144084535731830878405785
+@@ -147,9 +147,7 @@
+ meanrows.ts min 2000-01-01T00:25:12.349534
+ meanrows.ts notnull false
+ meanrows.ts nulls 0
+-meanrows.ts3 hash 511974166375627962356904
+-meanrows.ts3 max 2020-01-02T03:46:39.996000
+-meanrows.ts3 min 2020-01-01T00:00:00.061000
++meanrows.ts3 hash 512265397352993835836653
+ meanrows.ts3 notnull false
+ meanrows.ts3 nulls 111111
+ meanrows.tsltz hash 576603949327298110623213
+@@ -157,9 +155,9 @@
+ meanrows.tsltz min 2010-01-01T00:00:44.000000Z
+ meanrows.tsltz notnull false
+ meanrows.tsltz nulls 0
+-meanrows.tstz hash 575935918767832339677301
+-meanrows.tstz max 2025-01-01T03:12:30.000000Z
+-meanrows.tstz min 2000-01-01T00:08:42.000000Z
++meanrows.tstz hash 576611563405815872998167
++meanrows.tstz max 2024-12-31T22:36:34.000000Z
++meanrows.tstz min 2000-01-01T00:01:47.000000Z
+ meanrows.tstz notnull false
+ meanrows.tstz nulls 0
+ meanrows.yesno hash 576518195445192529838605
+@@ -188,9 +186,9 @@
+ smallrows.id min 1
+ smallrows.id notnull true
+ smallrows.id nulls 0
+-smallrows.ordered hash 2882838828276682578836053
+-smallrows.ordered max 2023-09-10T18:52:20.000000
+-smallrows.ordered min 2010-01-01T00:00:46.000000
++smallrows.ordered hash 2882046894047044171539747
++smallrows.ordered max 2023-09-10T00:00:00.000000
++smallrows.ordered min 2010-01-01T00:00:00.000000
+ smallrows.ordered notnull true
+ smallrows.ordered nulls 0
+ smallrows.quantity avg 10.5

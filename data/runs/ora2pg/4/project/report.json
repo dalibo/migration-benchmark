@@ -1,0 +1,17 @@
+{
+"ora2pg version": 25.0,
+"Version": "Oracle AI Database 26ai Free Release 23.26.4.0.0",
+"Schema": "BIGCOPY",
+"Size": "9724.50 MB",
+"objects": [{"object":"DATABASE LINK","number":0,"invalid":0,"cost value":0.00,"comment":"Database links will be exported as SQL/MED PostgreSQL's Foreign Data Wrapper (FDW) extensions using oracle_fdw.",
+"details":""}
+,{"object":"GLOBAL TEMPORARY TABLE","number":0,"invalid":0,"cost value":0.00,"comment":"Global temporary table are not supported by PostgreSQL and will not be exported. You will have to rewrite some application code to match the PostgreSQL temporary table behavior.",
+"details":""}
+,{"object":"JOB","number":0,"invalid":0,"cost value":0.00,"comment":"Job are not exported. You may set external cron job with them.",
+"details":""}
+,{"object":"SYNONYM","number":0,"invalid":0,"cost value":0.00,"comment":"SYNONYMs will be exported as views. SYNONYMs do not exists with PostgreSQL but a common workaround is to use views or set the PostgreSQL search_path in your session to access object outside the current schema.",
+"details":""}
+,{"object":"TABLE","number":4,"invalid":0,"cost value":1.00,"comment":"",
+"details":"Total number of rows: 6003250. Top 10 of tables sorted by number of rows:. smallrows has 5000000 rows. meanrows has 1000000 rows. bigclobs has 2000 rows. bigblobs has 1250 rows. Top 10 of largest tables:. "}
+]
+,"total number":4,"total invalid":0,"total cost":1.00,"human days cost":"1 person-day(s)","migration level":"A-1"}

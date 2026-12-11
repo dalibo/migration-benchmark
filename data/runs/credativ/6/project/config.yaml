@@ -1,0 +1,76 @@
+{
+  "workflow": "standard",
+  "pre_migration_analysis": {
+    "top_n_tables": {
+      "by_rows": 10,
+      "by_size": 10,
+      "by_columns": 10,
+      "by_indexes": 10,
+      "by_constraints": 10
+    }
+  },
+  "migrator": {
+    "type": "postgresql",
+    "host": "postgres",
+    "port": 5432,
+    "username": "postgres",
+    "password": "",
+    "database": "migbench",
+    "schema": "migrator"
+  },
+  "source": {
+    "type": "oracle",
+    "host": "oracle",
+    "port": 1521,
+    "username": "BIGCOPY",
+    "password": "M1gB3nch",
+    "database": "FREEPDB1",
+    "schema": "BIGCOPY",
+    "connectivity": "native",
+    "oracle_thick_mode": false
+  },
+  "target": {
+    "type": "postgresql",
+    "host": "postgres",
+    "port": 5432,
+    "username": "postgres",
+    "password": "",
+    "database": "migbench",
+    "schema": "bigcopy",
+    "settings": {
+      "maintenance_work_mem": "1GB"
+    }
+  },
+  "table_settings": [
+    {
+      "table_name": [
+        "BIGBLOBS",
+        "BIGCLOBS"
+      ],
+      "batch_size": 20
+    }
+  ],
+  "migration": {
+    "drop_schema": true,
+    "drop_tables": true,
+    "truncate_tables": true,
+    "create_tables": true,
+    "migrate_data": true,
+    "migrate_indexes": true,
+    "migrate_constraints": true,
+    "migrate_funcprocs": true,
+    "migrate_triggers": true,
+    "migrate_views": true,
+    "set_sequences": true,
+    "on_error": "continue",
+    "parallel_workers": 4,
+    "batch_size": 10000,
+    "names_case_handling": "lower"
+  },
+  "include_tables": "all",
+  "exclude_tables": [],
+  "include_views": "all",
+  "exclude_views": [],
+  "include_funcprocs": "all",
+  "exclude_funcprocs": []
+}

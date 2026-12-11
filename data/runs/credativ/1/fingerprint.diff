@@ -1,5 +1,5 @@
 --- results/source-fingerprint.txt	2026-12-10 12:15:27.980149386 +0100
-+++ results/runs/credativ/1/postgres.txt	2026-12-11 09:54:03.871270341 +0100
++++ results/runs/credativ/1/postgres.txt	2026-12-11 14:30:47.792720206 +0100
 @@ -9,9 +9,9 @@
  bigblobs.content_size min 524742
  bigblobs.content_size notnull true

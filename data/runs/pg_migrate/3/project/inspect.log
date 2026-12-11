@@ -1,209 +1,209 @@
-time=2026-12-11T09:24:43.675Z level=DEBUG msg="Edited source DSN." dsn="oracle://BIGCOPY:M1gB3nch@oracle:1521/FREEPDB1?FETCH_AHEAD=true"
-time=2026-12-11T09:24:43.676Z level=DEBUG msg="Reading TOML file." path=/work/project/pg_migrate.toml
-time=2026-12-11T09:24:43.676Z level=DEBUG msg="Read project." status=initialized path=/work/project driver=oracle online=true
-time=2026-12-11T09:24:43.676Z level=DEBUG msg="Cache miss." name=Source
-time=2026-12-11T09:24:43.677Z level=DEBUG msg="Overriding datatype rule." match=date
-time=2026-12-11T09:24:43.677Z level=DEBUG msg="Cache miss." name=Target
-time=2026-12-11T09:24:43.677Z level=INFO msg="Inspecting source database." driver=oracle
-time=2026-12-11T09:24:43.677Z level=INFO msg="This may take some time."
-time=2026-12-11T09:24:43.677Z level=DEBUG msg="Opening database connection pool." key=source driver=oracle dsn=or:BIGCOPY@oracle:1521/FREEPDB1
-time=2026-12-11T09:24:43.677Z level=DEBUG msg="Connecting to database." key=source count=1
-time=2026-12-11T09:24:43.713Z level=DEBUG msg="Querying schemas."
-time=2026-12-11T09:24:43.716Z level=DEBUG msg="Inspected schemas." count=2 duration=2.502996ms
-time=2026-12-11T09:24:43.716Z level=DEBUG msg="Querying instance."
-time=2026-12-11T09:24:43.716Z level=DEBUG msg="Connecting to database." key=source count=2
-time=2026-12-11T09:24:43.718Z level=DEBUG msg="Inspected instance." count=3 duration=866.743µs
-time=2026-12-11T09:24:43.718Z level=DEBUG msg="Querying products."
-time=2026-12-11T09:24:43.719Z level=DEBUG msg="Inspected products." count=1 duration=805.488µs
-time=2026-12-11T09:24:43.719Z level=DEBUG msg="Querying nls-database."
-time=2026-12-11T09:24:43.721Z level=DEBUG msg="Inspected nls-database." count=20 duration=1.921389ms
-time=2026-12-11T09:24:43.721Z level=DEBUG msg="Querying nls-session."
-time=2026-12-11T09:24:43.722Z level=DEBUG msg="Inspected nls-session." count=17 duration=587.377µs
-time=2026-12-11T09:24:43.722Z level=DEBUG msg="Querying v-parameters."
-time=2026-12-11T09:24:43.744Z level=DEBUG msg="Inspected v-parameters." count=425 duration=20.510578ms
-time=2026-12-11T09:24:43.744Z level=INFO msg="Inspected metadata." database=FREEPDB1 software="Oracle AI Database 26ai Free" version=23.26.4.0.0
-time=2026-12-11T09:24:43.744Z level=DEBUG msg="Done inspecting metadata."
-time=2026-12-11T09:24:43.744Z level=DEBUG msg="Querying roles."
-time=2026-12-11T09:24:43.759Z level=DEBUG msg="Inspected roles." count=2 duration=14.91658ms
-time=2026-12-11T09:24:43.759Z level=INFO msg="Found roles." count=2
-time=2026-12-11T09:24:43.759Z level=DEBUG msg="Querying sequences."
-time=2026-12-11T09:24:43.762Z level=DEBUG msg="Inspected sequences." count=0 duration=2.545926ms
-time=2026-12-11T09:24:43.762Z level=DEBUG msg="Querying types."
-time=2026-12-11T09:24:43.766Z level=DEBUG msg="Inspected types." count=0 duration=3.423238ms
-time=2026-12-11T09:24:43.766Z level=DEBUG msg="Querying dblinks."
-time=2026-12-11T09:24:43.767Z level=DEBUG msg="Inspected dblinks." count=0 duration=662.909µs
-time=2026-12-11T09:24:43.767Z level=DEBUG msg="Querying synonyms."
-time=2026-12-11T09:24:43.782Z level=DEBUG msg="Querying routines."
-time=2026-12-11T09:24:43.782Z level=DEBUG msg="Connecting to database." key=source count=3
-time=2026-12-11T09:24:43.788Z level=DEBUG msg="Inspected routines." count=0 duration=6.017735ms
-time=2026-12-11T09:24:43.788Z level=DEBUG msg="Querying database-triggers."
-time=2026-12-11T09:24:43.795Z level=DEBUG msg="Inspected database-triggers." count=0 duration=6.726261ms
-time=2026-12-11T09:24:43.795Z level=DEBUG msg="Querying schema-triggers."
-time=2026-12-11T09:24:43.798Z level=DEBUG msg="Inspected schema-triggers." count=0 duration=2.162603ms
-time=2026-12-11T09:24:43.798Z level=DEBUG msg="Done inspecting routines."
-time=2026-12-11T09:24:43.816Z level=DEBUG msg="Inspected synonyms." count=0 duration=48.5829ms
-time=2026-12-11T09:24:43.816Z level=DEBUG msg="Querying jobs."
-time=2026-12-11T09:24:43.817Z level=DEBUG msg="Inspected jobs." count=0 duration=1.13606ms
-time=2026-12-11T09:24:43.817Z level=DEBUG msg="Querying scheduler."
-time=2026-12-11T09:24:43.820Z level=DEBUG msg="Inspected scheduler." count=0 duration=2.248436ms
-time=2026-12-11T09:24:43.820Z level=DEBUG msg="Done inspecting other objects."
-time=2026-12-11T09:24:43.848Z level=DEBUG msg="Querying tables."
-time=2026-12-11T09:24:43.848Z level=DEBUG msg="Connecting to database." key=source count=4
-time=2026-12-11T09:24:43.908Z level=DEBUG msg="Querying views."
-time=2026-12-11T09:24:43.934Z level=DEBUG msg="Inspected views." count=0 duration=25.184462ms
-time=2026-12-11T09:24:43.934Z level=DEBUG msg="Querying views-columns."
-time=2026-12-11T09:24:43.944Z level=DEBUG msg="Inspected views-columns." count=0 duration=9.895711ms
-time=2026-12-11T09:24:43.944Z level=DEBUG msg="Querying views-triggers."
-time=2026-12-11T09:24:43.945Z level=DEBUG msg="Inspected views-triggers." count=0 duration=1.405497ms
-time=2026-12-11T09:24:43.945Z level=DEBUG msg="Querying materialized-views."
-time=2026-12-11T09:24:43.947Z level=DEBUG msg="Inspected materialized-views." count=0 duration=1.227482ms
-time=2026-12-11T09:24:43.947Z level=DEBUG msg="Done inspecting views."
-time=2026-12-11T09:24:43.950Z level=DEBUG msg="Inspected tables." count=4 duration=101.76845ms
-time=2026-12-11T09:24:43.950Z level=INFO msg="Found tables." count=4
-time=2026-12-11T09:24:43.950Z level=DEBUG msg="Querying tables-triggers."
-time=2026-12-11T09:24:43.950Z level=DEBUG msg="Querying tables-indexes."
-time=2026-12-11T09:24:43.950Z level=DEBUG msg="Querying columns."
-time=2026-12-11T09:24:43.950Z level=DEBUG msg="Querying keys."
-time=2026-12-11T09:24:43.952Z level=DEBUG msg="Inspected tables-triggers." count=0 duration=2.052206ms
-time=2026-12-11T09:24:43.952Z level=DEBUG msg="Querying partitions."
-time=2026-12-11T09:24:43.979Z level=DEBUG msg="Inspected partitions." count=0 duration=26.172243ms
-time=2026-12-11T09:24:43.987Z level=DEBUG msg="Inspected columns." count=48 duration=34.659732ms
-time=2026-12-11T09:24:43.987Z level=DEBUG msg="Inspected tables-indexes." count=0 duration=36.48463ms
-time=2026-12-11T09:24:43.987Z level=DEBUG msg="Querying identities."
-time=2026-12-11T09:24:43.990Z level=DEBUG msg="Inspected identities." count=0 duration=2.70193ms
-time=2026-12-11T09:24:44.039Z level=DEBUG msg="Inspected keys." count=4 duration=88.472153ms
-time=2026-12-11T09:24:44.039Z level=INFO msg="Found tables keys." count=4
-time=2026-12-11T09:24:44.039Z level=DEBUG msg="Querying foreign-keys."
-time=2026-12-11T09:24:44.068Z level=DEBUG msg="Inspected foreign-keys." count=0 duration=28.149598ms
-time=2026-12-11T09:24:44.068Z level=DEBUG msg="Querying checks."
-time=2026-12-11T09:24:44.458Z level=DEBUG msg="Inspected checks." count=0 duration=390.063064ms
-time=2026-12-11T09:24:44.458Z level=DEBUG msg="Done inspecting tables."
-time=2026-12-11T09:24:44.458Z level=DEBUG msg="Skipping empty schema." name=BAASSYS
-time=2026-12-11T09:24:44.458Z level=INFO msg="Inspected schema." name=BIGCOPY
-time=2026-12-11T09:24:44.458Z level=DEBUG msg="Inspection completed." duration=781.311743ms
-time=2026-12-11T09:24:44.458Z level=INFO msg="Collecting statistics, this may take a while..."
-time=2026-12-11T09:24:44.459Z level=DEBUG msg="Querying size."
-time=2026-12-11T09:24:44.459Z level=DEBUG msg="Querying tables-stats."
-time=2026-12-11T09:24:44.537Z level=DEBUG msg="Inspected size." count=1 duration=77.977202ms
-time=2026-12-11T09:24:44.537Z level=INFO msg="Collected database statistics." size=9.5GB
-time=2026-12-11T09:24:44.537Z level=DEBUG msg="Querying columns-stats."
-time=2026-12-11T09:24:44.733Z level=DEBUG msg="Inspected columns-stats." count=48 duration=194.596597ms
-time=2026-12-11T09:24:44.733Z level=INFO msg="Collected columns statistics."
-time=2026-12-11T09:24:46.243Z level=DEBUG msg="Inspected tables-stats." count=4 duration=1.784038642s
-time=2026-12-11T09:24:46.243Z level=INFO msg="Collected tables statistics." count=4 missing=0
-time=2026-12-11T09:24:46.243Z level=INFO msg="All statistics collected." size=9.5GB
-time=2026-12-11T09:24:46.250Z level=DEBUG msg="Statistics collected." duration=1.791154005s
-time=2026-12-11T09:24:46.250Z level=INFO msg="Auditing catalog." driver=oracle catalog=Oracle
-time=2026-12-11T09:24:46.250Z level=INFO msg="Catalog audited."
-time=2026-12-11T09:24:46.327Z level=DEBUG msg="Converting object identifier." from=BIGCOPY to=bigcopy path=Roles/BIGCOPY
-time=2026-12-11T09:24:46.327Z level=DEBUG msg="Converting object identifier." from=PDBADMIN to=pdbadmin path=Roles/PDBADMIN
-time=2026-12-11T09:24:46.327Z level=DEBUG msg="Converting object identifier." from=BIGCOPY to=bigcopy path=Schemas/BIGCOPY
-time=2026-12-11T09:24:46.327Z level=DEBUG msg="Converting object identifier." from=BIGBLOBS to=bigblobs path=Tables/BIGCOPY.BIGBLOBS
-time=2026-12-11T09:24:46.327Z level=DEBUG msg="Converting object identifier." from=ID to=id path=Tables/BIGCOPY.BIGBLOBS/Columns/ID
-time=2026-12-11T09:24:46.327Z level=DEBUG msg="Converting column type." from="NUMBER(10, 0)" to=bigint path=Tables/BIGCOPY.BIGBLOBS/Columns/ID
-time=2026-12-11T09:24:46.327Z level=DEBUG msg="Converting object identifier." from=NAME to=name path=Tables/BIGCOPY.BIGBLOBS/Columns/NAME
-time=2026-12-11T09:24:46.328Z level=DEBUG msg="Converting column type." from=VARCHAR2(255) to=varchar(255) path=Tables/BIGCOPY.BIGBLOBS/Columns/NAME
-time=2026-12-11T09:24:46.328Z level=DEBUG msg="Converting object identifier." from=MIME_TYPE to=mime_type path=Tables/BIGCOPY.BIGBLOBS/Columns/MIME_TYPE
-time=2026-12-11T09:24:46.328Z level=DEBUG msg="Converting column type." from=VARCHAR2(100) to=varchar(100) path=Tables/BIGCOPY.BIGBLOBS/Columns/MIME_TYPE
-time=2026-12-11T09:24:46.328Z level=DEBUG msg="Converting object identifier." from=CREATED to=created path=Tables/BIGCOPY.BIGBLOBS/Columns/CREATED
-time=2026-12-11T09:24:46.328Z level=DEBUG msg="Converting column type." from=DATE to=timestamp path=Tables/BIGCOPY.BIGBLOBS/Columns/CREATED
-time=2026-12-11T09:24:46.328Z level=DEBUG msg="Converting object identifier." from=CONTENT_SIZE to=content_size path=Tables/BIGCOPY.BIGBLOBS/Columns/CONTENT_SIZE
-time=2026-12-11T09:24:46.328Z level=DEBUG msg="Converting column type." from="NUMBER(12, 0)" to=bigint path=Tables/BIGCOPY.BIGBLOBS/Columns/CONTENT_SIZE
-time=2026-12-11T09:24:46.328Z level=DEBUG msg="Converting object identifier." from=CONTENT to=content path=Tables/BIGCOPY.BIGBLOBS/Columns/CONTENT
-time=2026-12-11T09:24:46.328Z level=DEBUG msg="Converting column type." from=BLOB to=bytea path=Tables/BIGCOPY.BIGBLOBS/Columns/CONTENT
-time=2026-12-11T09:24:46.328Z level=DEBUG msg="Regenerating object identifier." from=SYS_C008928 to=bigblobs_pkey path=Tables/BIGCOPY.BIGBLOBS/Keys/SYS_C008928
-time=2026-12-11T09:24:46.328Z level=DEBUG msg="Converting object identifier." from=BIGCLOBS to=bigclobs path=Tables/BIGCOPY.BIGCLOBS
-time=2026-12-11T09:24:46.328Z level=DEBUG msg="Converting object identifier." from=ID to=id path=Tables/BIGCOPY.BIGCLOBS/Columns/ID
-time=2026-12-11T09:24:46.328Z level=DEBUG msg="Converting column type." from="NUMBER(10, 0)" to=bigint path=Tables/BIGCOPY.BIGCLOBS/Columns/ID
-time=2026-12-11T09:24:46.328Z level=DEBUG msg="Converting object identifier." from=BODY to=body path=Tables/BIGCOPY.BIGCLOBS/Columns/BODY
-time=2026-12-11T09:24:46.328Z level=DEBUG msg="Converting column type." from=CLOB to=text path=Tables/BIGCOPY.BIGCLOBS/Columns/BODY
-time=2026-12-11T09:24:46.328Z level=DEBUG msg="Regenerating object identifier." from=SYS_C008930 to=bigclobs_pkey path=Tables/BIGCOPY.BIGCLOBS/Keys/SYS_C008930
-time=2026-12-11T09:24:46.328Z level=DEBUG msg="Converting object identifier." from=MEANROWS to=meanrows path=Tables/BIGCOPY.MEANROWS
-time=2026-12-11T09:24:46.328Z level=DEBUG msg="Converting object identifier." from=ID to=id path=Tables/BIGCOPY.MEANROWS/Columns/ID
-time=2026-12-11T09:24:46.328Z level=DEBUG msg="Converting column type." from="NUMBER(10, 0)" to=bigint path=Tables/BIGCOPY.MEANROWS/Columns/ID
-time=2026-12-11T09:24:46.328Z level=DEBUG msg="Converting object identifier." from=N_SMALL to=n_small path=Tables/BIGCOPY.MEANROWS/Columns/N_SMALL
-time=2026-12-11T09:24:46.328Z level=DEBUG msg="Converting column type." from="NUMBER(4, 0)" to=smallint path=Tables/BIGCOPY.MEANROWS/Columns/N_SMALL
-time=2026-12-11T09:24:46.328Z level=DEBUG msg="Converting object identifier." from=N_INT to=n_int path=Tables/BIGCOPY.MEANROWS/Columns/N_INT
-time=2026-12-11T09:24:46.328Z level=DEBUG msg="Converting column type." from="NUMBER(9, 0)" to=integer path=Tables/BIGCOPY.MEANROWS/Columns/N_INT
-time=2026-12-11T09:24:46.328Z level=DEBUG msg="Converting object identifier." from=N_BIG to=n_big path=Tables/BIGCOPY.MEANROWS/Columns/N_BIG
-time=2026-12-11T09:24:46.328Z level=DEBUG msg="Converting column type." from="NUMBER(18, 0)" to=bigint path=Tables/BIGCOPY.MEANROWS/Columns/N_BIG
-time=2026-12-11T09:24:46.328Z level=DEBUG msg="Converting object identifier." from=N_INTEGER to=n_integer path=Tables/BIGCOPY.MEANROWS/Columns/N_INTEGER
-time=2026-12-11T09:24:46.328Z level=DEBUG msg="Converting column type." from="NUMBER(*, 0)" to="numeric(38, 0)" path=Tables/BIGCOPY.MEANROWS/Columns/N_INTEGER
-time=2026-12-11T09:24:46.328Z level=DEBUG msg="Converting object identifier." from=N_BARE to=n_bare path=Tables/BIGCOPY.MEANROWS/Columns/N_BARE
-time=2026-12-11T09:24:46.328Z level=DEBUG msg="Converting column type." from=NUMBER to=numeric path=Tables/BIGCOPY.MEANROWS/Columns/N_BARE
-time=2026-12-11T09:24:46.328Z level=DEBUG msg="Converting object identifier." from=N_DEC to=n_dec path=Tables/BIGCOPY.MEANROWS/Columns/N_DEC
-time=2026-12-11T09:24:46.328Z level=DEBUG msg="Converting column type." from="NUMBER(15, 4)" to="numeric(15, 4)" path=Tables/BIGCOPY.MEANROWS/Columns/N_DEC
-time=2026-12-11T09:24:46.328Z level=DEBUG msg="Converting object identifier." from=N_FLAG to=n_flag path=Tables/BIGCOPY.MEANROWS/Columns/N_FLAG
-time=2026-12-11T09:24:46.328Z level=DEBUG msg="Converting column type." from="NUMBER(1, 0)" to=smallint path=Tables/BIGCOPY.MEANROWS/Columns/N_FLAG
-time=2026-12-11T09:24:46.328Z level=DEBUG msg="Converting object identifier." from=BF to=bf path=Tables/BIGCOPY.MEANROWS/Columns/BF
-time=2026-12-11T09:24:46.328Z level=DEBUG msg="Converting column type." from=BINARY_FLOAT to=real path=Tables/BIGCOPY.MEANROWS/Columns/BF
-time=2026-12-11T09:24:46.328Z level=DEBUG msg="Converting object identifier." from=BD to=bd path=Tables/BIGCOPY.MEANROWS/Columns/BD
-time=2026-12-11T09:24:46.328Z level=DEBUG msg="Converting column type." from=BINARY_DOUBLE to="double precision" path=Tables/BIGCOPY.MEANROWS/Columns/BD
-time=2026-12-11T09:24:46.328Z level=DEBUG msg="Converting object identifier." from=FL to=fl path=Tables/BIGCOPY.MEANROWS/Columns/FL
-time=2026-12-11T09:24:46.329Z level=DEBUG msg="Converting column type." from=FLOAT(126) to="double precision" path=Tables/BIGCOPY.MEANROWS/Columns/FL
-time=2026-12-11T09:24:46.329Z level=DEBUG msg="Converting object identifier." from=YESNO to=yesno path=Tables/BIGCOPY.MEANROWS/Columns/YESNO
-time=2026-12-11T09:24:46.329Z level=DEBUG msg="Converting column type." from=CHAR(1) to=char(1) path=Tables/BIGCOPY.MEANROWS/Columns/YESNO
-time=2026-12-11T09:24:46.329Z level=DEBUG msg="Converting object identifier." from=CODE to=code path=Tables/BIGCOPY.MEANROWS/Columns/CODE
-time=2026-12-11T09:24:46.329Z level=DEBUG msg="Converting column type." from=CHAR(10) to=char(10) path=Tables/BIGCOPY.MEANROWS/Columns/CODE
-time=2026-12-11T09:24:46.329Z level=DEBUG msg="Converting object identifier." from=LABEL to=label path=Tables/BIGCOPY.MEANROWS/Columns/LABEL
-time=2026-12-11T09:24:46.329Z level=DEBUG msg="Converting column type." from=VARCHAR2(50) to=varchar(50) path=Tables/BIGCOPY.MEANROWS/Columns/LABEL
-time=2026-12-11T09:24:46.329Z level=DEBUG msg="Converting object identifier." from=NAME to=name path=Tables/BIGCOPY.MEANROWS/Columns/NAME
-time=2026-12-11T09:24:46.329Z level=DEBUG msg="Converting column type." from=NVARCHAR2(100) to=varchar(100) path=Tables/BIGCOPY.MEANROWS/Columns/NAME
-time=2026-12-11T09:24:46.329Z level=DEBUG msg="Converting object identifier." from=EMAIL to=email path=Tables/BIGCOPY.MEANROWS/Columns/EMAIL
-time=2026-12-11T09:24:46.329Z level=DEBUG msg="Converting column type." from=VARCHAR2(255) to=varchar(255) path=Tables/BIGCOPY.MEANROWS/Columns/EMAIL
-time=2026-12-11T09:24:46.329Z level=DEBUG msg="Converting object identifier." from=ADDRESS to=address path=Tables/BIGCOPY.MEANROWS/Columns/ADDRESS
-time=2026-12-11T09:24:46.329Z level=DEBUG msg="Converting column type." from=VARCHAR2(500) to=varchar(500) path=Tables/BIGCOPY.MEANROWS/Columns/ADDRESS
-time=2026-12-11T09:24:46.329Z level=DEBUG msg="Converting object identifier." from=DESCR to=descr path=Tables/BIGCOPY.MEANROWS/Columns/DESCR
-time=2026-12-11T09:24:46.329Z level=DEBUG msg="Converting column type." from=VARCHAR2(4000) to=varchar(4000) path=Tables/BIGCOPY.MEANROWS/Columns/DESCR
-time=2026-12-11T09:24:46.329Z level=DEBUG msg="Converting object identifier." from=BIGSTR0 to=bigstr0 path=Tables/BIGCOPY.MEANROWS/Columns/BIGSTR0
-time=2026-12-11T09:24:46.329Z level=DEBUG msg="Converting column type." from=VARCHAR2(4000) to=varchar(4000) path=Tables/BIGCOPY.MEANROWS/Columns/BIGSTR0
-time=2026-12-11T09:24:46.329Z level=DEBUG msg="Converting object identifier." from=BIGSTR1 to=bigstr1 path=Tables/BIGCOPY.MEANROWS/Columns/BIGSTR1
-time=2026-12-11T09:24:46.329Z level=DEBUG msg="Converting column type." from=VARCHAR2(4000) to=varchar(4000) path=Tables/BIGCOPY.MEANROWS/Columns/BIGSTR1
-time=2026-12-11T09:24:46.329Z level=DEBUG msg="Converting object identifier." from=NOTE to=note path=Tables/BIGCOPY.MEANROWS/Columns/NOTE
-time=2026-12-11T09:24:46.329Z level=DEBUG msg="Converting column type." from=CLOB to=text path=Tables/BIGCOPY.MEANROWS/Columns/NOTE
-time=2026-12-11T09:24:46.329Z level=DEBUG msg="Converting object identifier." from=D to=d path=Tables/BIGCOPY.MEANROWS/Columns/D
-time=2026-12-11T09:24:46.329Z level=DEBUG msg="Converting column type." from=DATE to=timestamp path=Tables/BIGCOPY.MEANROWS/Columns/D
-time=2026-12-11T09:24:46.329Z level=DEBUG msg="Converting object identifier." from=TS to=ts path=Tables/BIGCOPY.MEANROWS/Columns/TS
-time=2026-12-11T09:24:46.329Z level=DEBUG msg="Converting column type." from=TIMESTAMP(6) to=timestamp path=Tables/BIGCOPY.MEANROWS/Columns/TS
-time=2026-12-11T09:24:46.329Z level=DEBUG msg="Converting object identifier." from=TS3 to=ts3 path=Tables/BIGCOPY.MEANROWS/Columns/TS3
-time=2026-12-11T09:24:46.329Z level=DEBUG msg="Converting column type." from=TIMESTAMP(3) to=timestamp path=Tables/BIGCOPY.MEANROWS/Columns/TS3
-time=2026-12-11T09:24:46.329Z level=DEBUG msg="Converting object identifier." from=TSTZ to=tstz path=Tables/BIGCOPY.MEANROWS/Columns/TSTZ
-time=2026-12-11T09:24:46.329Z level=DEBUG msg="Converting column type." from="TIMESTAMP(6) WITH TIME ZONE" to="timestamp with time zone" path=Tables/BIGCOPY.MEANROWS/Columns/TSTZ
-time=2026-12-11T09:24:46.329Z level=DEBUG msg="Converting object identifier." from=TSLTZ to=tsltz path=Tables/BIGCOPY.MEANROWS/Columns/TSLTZ
-time=2026-12-11T09:24:46.330Z level=DEBUG msg="Converting column type." from="TIMESTAMP(6) WITH LOCAL TIME ZONE" to="timestamp with time zone" path=Tables/BIGCOPY.MEANROWS/Columns/TSLTZ
-time=2026-12-11T09:24:46.330Z level=DEBUG msg="Converting object identifier." from=GUID to=guid path=Tables/BIGCOPY.MEANROWS/Columns/GUID
-time=2026-12-11T09:24:46.330Z level=DEBUG msg="Converting column type." from=RAW(16) to=uuid path=Tables/BIGCOPY.MEANROWS/Columns/GUID
-time=2026-12-11T09:24:46.330Z level=DEBUG msg="Converting object identifier." from=DIGEST to=digest path=Tables/BIGCOPY.MEANROWS/Columns/DIGEST
-time=2026-12-11T09:24:46.330Z level=DEBUG msg="Converting column type." from=RAW(20) to=bytea path=Tables/BIGCOPY.MEANROWS/Columns/DIGEST
-time=2026-12-11T09:24:46.330Z level=DEBUG msg="Regenerating object identifier." from=SYS_C008940 to=meanrows_pkey path=Tables/BIGCOPY.MEANROWS/Keys/SYS_C008940
-time=2026-12-11T09:24:46.330Z level=DEBUG msg="Converting object identifier." from=SMALLROWS to=smallrows path=Tables/BIGCOPY.SMALLROWS
-time=2026-12-11T09:24:46.330Z level=DEBUG msg="Converting object identifier." from=ID to=id path=Tables/BIGCOPY.SMALLROWS/Columns/ID
-time=2026-12-11T09:24:46.330Z level=DEBUG msg="Converting column type." from="NUMBER(18, 0)" to=bigint path=Tables/BIGCOPY.SMALLROWS/Columns/ID
-time=2026-12-11T09:24:46.330Z level=DEBUG msg="Converting object identifier." from=CUSTOMER_ID to=customer_id path=Tables/BIGCOPY.SMALLROWS/Columns/CUSTOMER_ID
-time=2026-12-11T09:24:46.330Z level=DEBUG msg="Converting column type." from="NUMBER(9, 0)" to=integer path=Tables/BIGCOPY.SMALLROWS/Columns/CUSTOMER_ID
-time=2026-12-11T09:24:46.330Z level=DEBUG msg="Converting object identifier." from=STORE_ID to=store_id path=Tables/BIGCOPY.SMALLROWS/Columns/STORE_ID
-time=2026-12-11T09:24:46.330Z level=DEBUG msg="Converting column type." from="NUMBER(4, 0)" to=smallint path=Tables/BIGCOPY.SMALLROWS/Columns/STORE_ID
-time=2026-12-11T09:24:46.330Z level=DEBUG msg="Converting object identifier." from=STATUS to=status path=Tables/BIGCOPY.SMALLROWS/Columns/STATUS
-time=2026-12-11T09:24:46.330Z level=DEBUG msg="Converting column type." from=CHAR(1) to=char(1) path=Tables/BIGCOPY.SMALLROWS/Columns/STATUS
-time=2026-12-11T09:24:46.330Z level=DEBUG msg="Converting object identifier." from=QUANTITY to=quantity path=Tables/BIGCOPY.SMALLROWS/Columns/QUANTITY
-time=2026-12-11T09:24:46.330Z level=DEBUG msg="Converting column type." from="NUMBER(6, 0)" to=integer path=Tables/BIGCOPY.SMALLROWS/Columns/QUANTITY
-time=2026-12-11T09:24:46.330Z level=DEBUG msg="Converting object identifier." from=UNIT_PRICE to=unit_price path=Tables/BIGCOPY.SMALLROWS/Columns/UNIT_PRICE
-time=2026-12-11T09:24:46.330Z level=DEBUG msg="Converting column type." from="NUMBER(10, 2)" to="numeric(10, 2)" path=Tables/BIGCOPY.SMALLROWS/Columns/UNIT_PRICE
-time=2026-12-11T09:24:46.330Z level=DEBUG msg="Converting object identifier." from=AMOUNT to=amount path=Tables/BIGCOPY.SMALLROWS/Columns/AMOUNT
-time=2026-12-11T09:24:46.330Z level=DEBUG msg="Converting column type." from="NUMBER(12, 2)" to="numeric(12, 2)" path=Tables/BIGCOPY.SMALLROWS/Columns/AMOUNT
-time=2026-12-11T09:24:46.330Z level=DEBUG msg="Converting object identifier." from=DISCOUNT to=discount path=Tables/BIGCOPY.SMALLROWS/Columns/DISCOUNT
-time=2026-12-11T09:24:46.330Z level=DEBUG msg="Converting column type." from="NUMBER(5, 4)" to="numeric(5, 4)" path=Tables/BIGCOPY.SMALLROWS/Columns/DISCOUNT
-time=2026-12-11T09:24:46.330Z level=DEBUG msg="Converting object identifier." from=WEIGHT to=weight path=Tables/BIGCOPY.SMALLROWS/Columns/WEIGHT
-time=2026-12-11T09:24:46.330Z level=DEBUG msg="Converting column type." from=BINARY_DOUBLE to="double precision" path=Tables/BIGCOPY.SMALLROWS/Columns/WEIGHT
-time=2026-12-11T09:24:46.330Z level=DEBUG msg="Converting object identifier." from=REFERENCE to=reference path=Tables/BIGCOPY.SMALLROWS/Columns/REFERENCE
-time=2026-12-11T09:24:46.330Z level=DEBUG msg="Converting column type." from=VARCHAR2(20) to=varchar(20) path=Tables/BIGCOPY.SMALLROWS/Columns/REFERENCE
-time=2026-12-11T09:24:46.330Z level=DEBUG msg="Converting object identifier." from=ORDERED to=ordered path=Tables/BIGCOPY.SMALLROWS/Columns/ORDERED
-time=2026-12-11T09:24:46.330Z level=DEBUG msg="Converting column type." from=DATE to=timestamp path=Tables/BIGCOPY.SMALLROWS/Columns/ORDERED
-time=2026-12-11T09:24:46.330Z level=DEBUG msg="Converting object identifier." from=SHIPPED to=shipped path=Tables/BIGCOPY.SMALLROWS/Columns/SHIPPED
-time=2026-12-11T09:24:46.331Z level=DEBUG msg="Converting column type." from=TIMESTAMP(6) to=timestamp path=Tables/BIGCOPY.SMALLROWS/Columns/SHIPPED
-time=2026-12-11T09:24:46.331Z level=DEBUG msg="Regenerating object identifier." from=SYS_C008939 to=smallrows_pkey path=Tables/BIGCOPY.SMALLROWS/Keys/SYS_C008939
-time=2026-12-11T09:24:46.333Z level=INFO msg="Converted catalog for PostgreSQL."
-time=2026-12-11T09:24:46.333Z level=INFO msg="Auditing catalog." driver=oracle catalog=PostgreSQL
-time=2026-12-11T09:24:46.343Z level=DEBUG msg="Databases connections closed." source=4 target=0
-time=2026-12-11T09:24:46.343Z level=INFO msg="Inspection terminated." errs=0 source="Oracle AI Database 26ai Free" version=23.0.0.0.0 online=true
-time=2026-12-11T09:24:46.343Z level=INFO msg="Execute pg_migrate dump to migrate to PostgreSQL."
+time=2026-12-11T14:00:24.332Z level=DEBUG msg="Edited source DSN." dsn="oracle://BIGCOPY:M1gB3nch@oracle:1521/FREEPDB1?FETCH_AHEAD=true"
+time=2026-12-11T14:00:24.332Z level=DEBUG msg="Reading TOML file." path=/work/project/pg_migrate.toml
+time=2026-12-11T14:00:24.332Z level=DEBUG msg="Read project." status=initialized path=/work/project driver=oracle online=true
+time=2026-12-11T14:00:24.333Z level=DEBUG msg="Cache miss." name=Source
+time=2026-12-11T14:00:24.333Z level=DEBUG msg="Overriding datatype rule." match=date
+time=2026-12-11T14:00:24.333Z level=DEBUG msg="Cache miss." name=Target
+time=2026-12-11T14:00:24.333Z level=INFO msg="Inspecting source database." driver=oracle
+time=2026-12-11T14:00:24.333Z level=INFO msg="This may take some time."
+time=2026-12-11T14:00:24.333Z level=DEBUG msg="Opening database connection pool." key=source driver=oracle dsn=or:BIGCOPY@oracle:1521/FREEPDB1
+time=2026-12-11T14:00:24.333Z level=DEBUG msg="Connecting to database." key=source count=1
+time=2026-12-11T14:00:24.365Z level=DEBUG msg="Querying schemas."
+time=2026-12-11T14:00:24.367Z level=DEBUG msg="Inspected schemas." count=2 duration=1.771736ms
+time=2026-12-11T14:00:24.367Z level=DEBUG msg="Connecting to database." key=source count=2
+time=2026-12-11T14:00:24.419Z level=DEBUG msg="Querying instance."
+time=2026-12-11T14:00:24.420Z level=DEBUG msg="Querying views."
+time=2026-12-11T14:00:24.420Z level=DEBUG msg="Connecting to database." key=source count=3
+time=2026-12-11T14:00:24.421Z level=DEBUG msg="Inspected instance." count=3 duration=689.829µs
+time=2026-12-11T14:00:24.421Z level=DEBUG msg="Querying products."
+time=2026-12-11T14:00:24.421Z level=DEBUG msg="Inspected products." count=1 duration=646.307µs
+time=2026-12-11T14:00:24.421Z level=DEBUG msg="Querying nls-database."
+time=2026-12-11T14:00:24.425Z level=DEBUG msg="Inspected nls-database." count=20 duration=2.784593ms
+time=2026-12-11T14:00:24.425Z level=DEBUG msg="Querying nls-session."
+time=2026-12-11T14:00:24.425Z level=DEBUG msg="Inspected nls-session." count=17 duration=368.213µs
+time=2026-12-11T14:00:24.425Z level=DEBUG msg="Querying v-parameters."
+time=2026-12-11T14:00:24.448Z level=DEBUG msg="Inspected v-parameters." count=425 duration=21.43416ms
+time=2026-12-11T14:00:24.448Z level=INFO msg="Inspected metadata." database=FREEPDB1 software="Oracle AI Database 26ai Free" version=23.26.4.0.0
+time=2026-12-11T14:00:24.448Z level=DEBUG msg="Done inspecting metadata."
+time=2026-12-11T14:00:24.448Z level=DEBUG msg="Querying roles."
+time=2026-12-11T14:00:24.475Z level=DEBUG msg="Inspected views." count=0 duration=54.978433ms
+time=2026-12-11T14:00:24.475Z level=DEBUG msg="Querying views-columns."
+time=2026-12-11T14:00:24.485Z level=DEBUG msg="Inspected views-columns." count=0 duration=9.744228ms
+time=2026-12-11T14:00:24.485Z level=DEBUG msg="Querying views-triggers."
+time=2026-12-11T14:00:24.487Z level=DEBUG msg="Querying tables."
+time=2026-12-11T14:00:24.487Z level=DEBUG msg="Connecting to database." key=source count=4
+time=2026-12-11T14:00:24.489Z level=DEBUG msg="Inspected views-triggers." count=0 duration=4.343048ms
+time=2026-12-11T14:00:24.490Z level=DEBUG msg="Querying materialized-views."
+time=2026-12-11T14:00:24.491Z level=DEBUG msg="Inspected materialized-views." count=0 duration=1.579845ms
+time=2026-12-11T14:00:24.491Z level=DEBUG msg="Done inspecting views."
+time=2026-12-11T14:00:24.533Z level=DEBUG msg="Inspected roles." count=2 duration=83.902305ms
+time=2026-12-11T14:00:24.533Z level=INFO msg="Found roles." count=2
+time=2026-12-11T14:00:24.533Z level=DEBUG msg="Querying sequences."
+time=2026-12-11T14:00:24.536Z level=DEBUG msg="Inspected sequences." count=0 duration=3.131466ms
+time=2026-12-11T14:00:24.536Z level=DEBUG msg="Querying types."
+time=2026-12-11T14:00:24.538Z level=DEBUG msg="Inspected types." count=0 duration=1.834143ms
+time=2026-12-11T14:00:24.538Z level=DEBUG msg="Querying dblinks."
+time=2026-12-11T14:00:24.539Z level=DEBUG msg="Inspected dblinks." count=0 duration=687.584µs
+time=2026-12-11T14:00:24.539Z level=DEBUG msg="Querying synonyms."
+time=2026-12-11T14:00:24.558Z level=DEBUG msg="Querying routines."
+time=2026-12-11T14:00:24.564Z level=DEBUG msg="Inspected routines." count=0 duration=5.211323ms
+time=2026-12-11T14:00:24.564Z level=DEBUG msg="Querying database-triggers."
+time=2026-12-11T14:00:24.568Z level=DEBUG msg="Inspected database-triggers." count=0 duration=3.638491ms
+time=2026-12-11T14:00:24.568Z level=DEBUG msg="Querying schema-triggers."
+time=2026-12-11T14:00:24.571Z level=DEBUG msg="Inspected schema-triggers." count=0 duration=2.36354ms
+time=2026-12-11T14:00:24.571Z level=DEBUG msg="Done inspecting routines."
+time=2026-12-11T14:00:24.581Z level=DEBUG msg="Inspected synonyms." count=0 duration=40.873083ms
+time=2026-12-11T14:00:24.581Z level=DEBUG msg="Querying jobs."
+time=2026-12-11T14:00:24.583Z level=DEBUG msg="Inspected jobs." count=0 duration=1.258309ms
+time=2026-12-11T14:00:24.583Z level=DEBUG msg="Querying scheduler."
+time=2026-12-11T14:00:24.585Z level=DEBUG msg="Inspected scheduler." count=0 duration=2.314148ms
+time=2026-12-11T14:00:24.586Z level=DEBUG msg="Done inspecting other objects."
+time=2026-12-11T14:00:24.590Z level=DEBUG msg="Inspected tables." count=4 duration=103.164245ms
+time=2026-12-11T14:00:24.590Z level=INFO msg="Found tables." count=4
+time=2026-12-11T14:00:24.590Z level=DEBUG msg="Querying columns."
+time=2026-12-11T14:00:24.590Z level=DEBUG msg="Querying keys."
+time=2026-12-11T14:00:24.590Z level=DEBUG msg="Querying tables-triggers."
+time=2026-12-11T14:00:24.590Z level=DEBUG msg="Querying tables-indexes."
+time=2026-12-11T14:00:24.593Z level=DEBUG msg="Inspected tables-triggers." count=0 duration=2.034029ms
+time=2026-12-11T14:00:24.593Z level=DEBUG msg="Querying partitions."
+time=2026-12-11T14:00:24.625Z level=DEBUG msg="Inspected partitions." count=0 duration=32.364752ms
+time=2026-12-11T14:00:24.631Z level=DEBUG msg="Inspected columns." count=48 duration=39.707127ms
+time=2026-12-11T14:00:24.631Z level=DEBUG msg="Querying identities."
+time=2026-12-11T14:00:24.634Z level=DEBUG msg="Inspected identities." count=0 duration=2.351748ms
+time=2026-12-11T14:00:24.636Z level=DEBUG msg="Inspected tables-indexes." count=0 duration=45.144405ms
+time=2026-12-11T14:00:24.663Z level=DEBUG msg="Inspected keys." count=4 duration=72.766647ms
+time=2026-12-11T14:00:24.663Z level=INFO msg="Found tables keys." count=4
+time=2026-12-11T14:00:24.664Z level=DEBUG msg="Querying foreign-keys."
+time=2026-12-11T14:00:24.691Z level=DEBUG msg="Inspected foreign-keys." count=0 duration=27.086994ms
+time=2026-12-11T14:00:24.691Z level=DEBUG msg="Querying checks."
+time=2026-12-11T14:00:25.103Z level=DEBUG msg="Inspected checks." count=0 duration=411.487337ms
+time=2026-12-11T14:00:25.103Z level=DEBUG msg="Done inspecting tables."
+time=2026-12-11T14:00:25.103Z level=DEBUG msg="Skipping empty schema." name=BAASSYS
+time=2026-12-11T14:00:25.103Z level=INFO msg="Inspected schema." name=BIGCOPY
+time=2026-12-11T14:00:25.103Z level=DEBUG msg="Inspection completed." duration=769.523939ms
+time=2026-12-11T14:00:25.103Z level=INFO msg="Collecting statistics, this may take a while..."
+time=2026-12-11T14:00:25.103Z level=DEBUG msg="Querying size."
+time=2026-12-11T14:00:25.103Z level=DEBUG msg="Querying tables-stats."
+time=2026-12-11T14:00:25.167Z level=DEBUG msg="Inspected size." count=1 duration=63.757403ms
+time=2026-12-11T14:00:25.167Z level=INFO msg="Collected database statistics." size=9.5GB
+time=2026-12-11T14:00:25.167Z level=DEBUG msg="Querying columns-stats."
+time=2026-12-11T14:00:25.369Z level=DEBUG msg="Inspected columns-stats." count=48 duration=200.640158ms
+time=2026-12-11T14:00:25.369Z level=INFO msg="Collected columns statistics."
+time=2026-12-11T14:00:27.101Z level=DEBUG msg="Inspected tables-stats." count=4 duration=1.997584339s
+time=2026-12-11T14:00:27.101Z level=INFO msg="Collected tables statistics." count=4 missing=0
+time=2026-12-11T14:00:27.101Z level=INFO msg="All statistics collected." size=9.5GB
+time=2026-12-11T14:00:27.105Z level=DEBUG msg="Statistics collected." duration=2.001838138s
+time=2026-12-11T14:00:27.105Z level=INFO msg="Auditing catalog." driver=oracle catalog=Oracle
+time=2026-12-11T14:00:27.105Z level=INFO msg="Catalog audited."
+time=2026-12-11T14:00:27.152Z level=DEBUG msg="Converting object identifier." from=BIGCOPY to=bigcopy path=Roles/BIGCOPY
+time=2026-12-11T14:00:27.152Z level=DEBUG msg="Converting object identifier." from=PDBADMIN to=pdbadmin path=Roles/PDBADMIN
+time=2026-12-11T14:00:27.152Z level=DEBUG msg="Converting object identifier." from=BIGCOPY to=bigcopy path=Schemas/BIGCOPY
+time=2026-12-11T14:00:27.152Z level=DEBUG msg="Converting object identifier." from=BIGBLOBS to=bigblobs path=Tables/BIGCOPY.BIGBLOBS
+time=2026-12-11T14:00:27.152Z level=DEBUG msg="Converting object identifier." from=ID to=id path=Tables/BIGCOPY.BIGBLOBS/Columns/ID
+time=2026-12-11T14:00:27.152Z level=DEBUG msg="Converting column type." from="NUMBER(10, 0)" to=bigint path=Tables/BIGCOPY.BIGBLOBS/Columns/ID
+time=2026-12-11T14:00:27.152Z level=DEBUG msg="Converting object identifier." from=NAME to=name path=Tables/BIGCOPY.BIGBLOBS/Columns/NAME
+time=2026-12-11T14:00:27.152Z level=DEBUG msg="Converting column type." from=VARCHAR2(255) to=varchar(255) path=Tables/BIGCOPY.BIGBLOBS/Columns/NAME
+time=2026-12-11T14:00:27.152Z level=DEBUG msg="Converting object identifier." from=MIME_TYPE to=mime_type path=Tables/BIGCOPY.BIGBLOBS/Columns/MIME_TYPE
+time=2026-12-11T14:00:27.152Z level=DEBUG msg="Converting column type." from=VARCHAR2(100) to=varchar(100) path=Tables/BIGCOPY.BIGBLOBS/Columns/MIME_TYPE
+time=2026-12-11T14:00:27.152Z level=DEBUG msg="Converting object identifier." from=CREATED to=created path=Tables/BIGCOPY.BIGBLOBS/Columns/CREATED
+time=2026-12-11T14:00:27.152Z level=DEBUG msg="Converting column type." from=DATE to=timestamp path=Tables/BIGCOPY.BIGBLOBS/Columns/CREATED
+time=2026-12-11T14:00:27.152Z level=DEBUG msg="Converting object identifier." from=CONTENT_SIZE to=content_size path=Tables/BIGCOPY.BIGBLOBS/Columns/CONTENT_SIZE
+time=2026-12-11T14:00:27.152Z level=DEBUG msg="Converting column type." from="NUMBER(12, 0)" to=bigint path=Tables/BIGCOPY.BIGBLOBS/Columns/CONTENT_SIZE
+time=2026-12-11T14:00:27.152Z level=DEBUG msg="Converting object identifier." from=CONTENT to=content path=Tables/BIGCOPY.BIGBLOBS/Columns/CONTENT
+time=2026-12-11T14:00:27.152Z level=DEBUG msg="Converting column type." from=BLOB to=bytea path=Tables/BIGCOPY.BIGBLOBS/Columns/CONTENT
+time=2026-12-11T14:00:27.152Z level=DEBUG msg="Regenerating object identifier." from=SYS_C008928 to=bigblobs_pkey path=Tables/BIGCOPY.BIGBLOBS/Keys/SYS_C008928
+time=2026-12-11T14:00:27.152Z level=DEBUG msg="Converting object identifier." from=BIGCLOBS to=bigclobs path=Tables/BIGCOPY.BIGCLOBS
+time=2026-12-11T14:00:27.152Z level=DEBUG msg="Converting object identifier." from=ID to=id path=Tables/BIGCOPY.BIGCLOBS/Columns/ID
+time=2026-12-11T14:00:27.152Z level=DEBUG msg="Converting column type." from="NUMBER(10, 0)" to=bigint path=Tables/BIGCOPY.BIGCLOBS/Columns/ID
+time=2026-12-11T14:00:27.152Z level=DEBUG msg="Converting object identifier." from=BODY to=body path=Tables/BIGCOPY.BIGCLOBS/Columns/BODY
+time=2026-12-11T14:00:27.152Z level=DEBUG msg="Converting column type." from=CLOB to=text path=Tables/BIGCOPY.BIGCLOBS/Columns/BODY
+time=2026-12-11T14:00:27.152Z level=DEBUG msg="Regenerating object identifier." from=SYS_C008930 to=bigclobs_pkey path=Tables/BIGCOPY.BIGCLOBS/Keys/SYS_C008930
+time=2026-12-11T14:00:27.152Z level=DEBUG msg="Converting object identifier." from=MEANROWS to=meanrows path=Tables/BIGCOPY.MEANROWS
+time=2026-12-11T14:00:27.152Z level=DEBUG msg="Converting object identifier." from=ID to=id path=Tables/BIGCOPY.MEANROWS/Columns/ID
+time=2026-12-11T14:00:27.152Z level=DEBUG msg="Converting column type." from="NUMBER(10, 0)" to=bigint path=Tables/BIGCOPY.MEANROWS/Columns/ID
+time=2026-12-11T14:00:27.152Z level=DEBUG msg="Converting object identifier." from=N_SMALL to=n_small path=Tables/BIGCOPY.MEANROWS/Columns/N_SMALL
+time=2026-12-11T14:00:27.152Z level=DEBUG msg="Converting column type." from="NUMBER(4, 0)" to=smallint path=Tables/BIGCOPY.MEANROWS/Columns/N_SMALL
+time=2026-12-11T14:00:27.152Z level=DEBUG msg="Converting object identifier." from=N_INT to=n_int path=Tables/BIGCOPY.MEANROWS/Columns/N_INT
+time=2026-12-11T14:00:27.152Z level=DEBUG msg="Converting column type." from="NUMBER(9, 0)" to=integer path=Tables/BIGCOPY.MEANROWS/Columns/N_INT
+time=2026-12-11T14:00:27.152Z level=DEBUG msg="Converting object identifier." from=N_BIG to=n_big path=Tables/BIGCOPY.MEANROWS/Columns/N_BIG
+time=2026-12-11T14:00:27.152Z level=DEBUG msg="Converting column type." from="NUMBER(18, 0)" to=bigint path=Tables/BIGCOPY.MEANROWS/Columns/N_BIG
+time=2026-12-11T14:00:27.152Z level=DEBUG msg="Converting object identifier." from=N_INTEGER to=n_integer path=Tables/BIGCOPY.MEANROWS/Columns/N_INTEGER
+time=2026-12-11T14:00:27.152Z level=DEBUG msg="Converting column type." from="NUMBER(*, 0)" to="numeric(38, 0)" path=Tables/BIGCOPY.MEANROWS/Columns/N_INTEGER
+time=2026-12-11T14:00:27.152Z level=DEBUG msg="Converting object identifier." from=N_BARE to=n_bare path=Tables/BIGCOPY.MEANROWS/Columns/N_BARE
+time=2026-12-11T14:00:27.152Z level=DEBUG msg="Converting column type." from=NUMBER to=numeric path=Tables/BIGCOPY.MEANROWS/Columns/N_BARE
+time=2026-12-11T14:00:27.152Z level=DEBUG msg="Converting object identifier." from=N_DEC to=n_dec path=Tables/BIGCOPY.MEANROWS/Columns/N_DEC
+time=2026-12-11T14:00:27.152Z level=DEBUG msg="Converting column type." from="NUMBER(15, 4)" to="numeric(15, 4)" path=Tables/BIGCOPY.MEANROWS/Columns/N_DEC
+time=2026-12-11T14:00:27.153Z level=DEBUG msg="Converting object identifier." from=N_FLAG to=n_flag path=Tables/BIGCOPY.MEANROWS/Columns/N_FLAG
+time=2026-12-11T14:00:27.153Z level=DEBUG msg="Converting column type." from="NUMBER(1, 0)" to=smallint path=Tables/BIGCOPY.MEANROWS/Columns/N_FLAG
+time=2026-12-11T14:00:27.153Z level=DEBUG msg="Converting object identifier." from=BF to=bf path=Tables/BIGCOPY.MEANROWS/Columns/BF
+time=2026-12-11T14:00:27.153Z level=DEBUG msg="Converting column type." from=BINARY_FLOAT to=real path=Tables/BIGCOPY.MEANROWS/Columns/BF
+time=2026-12-11T14:00:27.153Z level=DEBUG msg="Converting object identifier." from=BD to=bd path=Tables/BIGCOPY.MEANROWS/Columns/BD
+time=2026-12-11T14:00:27.153Z level=DEBUG msg="Converting column type." from=BINARY_DOUBLE to="double precision" path=Tables/BIGCOPY.MEANROWS/Columns/BD
+time=2026-12-11T14:00:27.153Z level=DEBUG msg="Converting object identifier." from=FL to=fl path=Tables/BIGCOPY.MEANROWS/Columns/FL
+time=2026-12-11T14:00:27.153Z level=DEBUG msg="Converting column type." from=FLOAT(126) to="double precision" path=Tables/BIGCOPY.MEANROWS/Columns/FL
+time=2026-12-11T14:00:27.153Z level=DEBUG msg="Converting object identifier." from=YESNO to=yesno path=Tables/BIGCOPY.MEANROWS/Columns/YESNO
+time=2026-12-11T14:00:27.153Z level=DEBUG msg="Converting column type." from=CHAR(1) to=char(1) path=Tables/BIGCOPY.MEANROWS/Columns/YESNO
+time=2026-12-11T14:00:27.153Z level=DEBUG msg="Converting object identifier." from=CODE to=code path=Tables/BIGCOPY.MEANROWS/Columns/CODE
+time=2026-12-11T14:00:27.153Z level=DEBUG msg="Converting column type." from=CHAR(10) to=char(10) path=Tables/BIGCOPY.MEANROWS/Columns/CODE
+time=2026-12-11T14:00:27.153Z level=DEBUG msg="Converting object identifier." from=LABEL to=label path=Tables/BIGCOPY.MEANROWS/Columns/LABEL
+time=2026-12-11T14:00:27.153Z level=DEBUG msg="Converting column type." from=VARCHAR2(50) to=varchar(50) path=Tables/BIGCOPY.MEANROWS/Columns/LABEL
+time=2026-12-11T14:00:27.153Z level=DEBUG msg="Converting object identifier." from=NAME to=name path=Tables/BIGCOPY.MEANROWS/Columns/NAME
+time=2026-12-11T14:00:27.153Z level=DEBUG msg="Converting column type." from=NVARCHAR2(100) to=varchar(100) path=Tables/BIGCOPY.MEANROWS/Columns/NAME
+time=2026-12-11T14:00:27.153Z level=DEBUG msg="Converting object identifier." from=EMAIL to=email path=Tables/BIGCOPY.MEANROWS/Columns/EMAIL
+time=2026-12-11T14:00:27.153Z level=DEBUG msg="Converting column type." from=VARCHAR2(255) to=varchar(255) path=Tables/BIGCOPY.MEANROWS/Columns/EMAIL
+time=2026-12-11T14:00:27.153Z level=DEBUG msg="Converting object identifier." from=ADDRESS to=address path=Tables/BIGCOPY.MEANROWS/Columns/ADDRESS
+time=2026-12-11T14:00:27.153Z level=DEBUG msg="Converting column type." from=VARCHAR2(500) to=varchar(500) path=Tables/BIGCOPY.MEANROWS/Columns/ADDRESS
+time=2026-12-11T14:00:27.153Z level=DEBUG msg="Converting object identifier." from=DESCR to=descr path=Tables/BIGCOPY.MEANROWS/Columns/DESCR
+time=2026-12-11T14:00:27.153Z level=DEBUG msg="Converting column type." from=VARCHAR2(4000) to=varchar(4000) path=Tables/BIGCOPY.MEANROWS/Columns/DESCR
+time=2026-12-11T14:00:27.153Z level=DEBUG msg="Converting object identifier." from=BIGSTR0 to=bigstr0 path=Tables/BIGCOPY.MEANROWS/Columns/BIGSTR0
+time=2026-12-11T14:00:27.153Z level=DEBUG msg="Converting column type." from=VARCHAR2(4000) to=varchar(4000) path=Tables/BIGCOPY.MEANROWS/Columns/BIGSTR0
+time=2026-12-11T14:00:27.153Z level=DEBUG msg="Converting object identifier." from=BIGSTR1 to=bigstr1 path=Tables/BIGCOPY.MEANROWS/Columns/BIGSTR1
+time=2026-12-11T14:00:27.153Z level=DEBUG msg="Converting column type." from=VARCHAR2(4000) to=varchar(4000) path=Tables/BIGCOPY.MEANROWS/Columns/BIGSTR1
+time=2026-12-11T14:00:27.153Z level=DEBUG msg="Converting object identifier." from=NOTE to=note path=Tables/BIGCOPY.MEANROWS/Columns/NOTE
+time=2026-12-11T14:00:27.153Z level=DEBUG msg="Converting column type." from=CLOB to=text path=Tables/BIGCOPY.MEANROWS/Columns/NOTE
+time=2026-12-11T14:00:27.153Z level=DEBUG msg="Converting object identifier." from=D to=d path=Tables/BIGCOPY.MEANROWS/Columns/D
+time=2026-12-11T14:00:27.153Z level=DEBUG msg="Converting column type." from=DATE to=timestamp path=Tables/BIGCOPY.MEANROWS/Columns/D
+time=2026-12-11T14:00:27.153Z level=DEBUG msg="Converting object identifier." from=TS to=ts path=Tables/BIGCOPY.MEANROWS/Columns/TS
+time=2026-12-11T14:00:27.153Z level=DEBUG msg="Converting column type." from=TIMESTAMP(6) to=timestamp path=Tables/BIGCOPY.MEANROWS/Columns/TS
+time=2026-12-11T14:00:27.153Z level=DEBUG msg="Converting object identifier." from=TS3 to=ts3 path=Tables/BIGCOPY.MEANROWS/Columns/TS3
+time=2026-12-11T14:00:27.153Z level=DEBUG msg="Converting column type." from=TIMESTAMP(3) to=timestamp path=Tables/BIGCOPY.MEANROWS/Columns/TS3
+time=2026-12-11T14:00:27.153Z level=DEBUG msg="Converting object identifier." from=TSTZ to=tstz path=Tables/BIGCOPY.MEANROWS/Columns/TSTZ
+time=2026-12-11T14:00:27.153Z level=DEBUG msg="Converting column type." from="TIMESTAMP(6) WITH TIME ZONE" to="timestamp with time zone" path=Tables/BIGCOPY.MEANROWS/Columns/TSTZ
+time=2026-12-11T14:00:27.153Z level=DEBUG msg="Converting object identifier." from=TSLTZ to=tsltz path=Tables/BIGCOPY.MEANROWS/Columns/TSLTZ
+time=2026-12-11T14:00:27.153Z level=DEBUG msg="Converting column type." from="TIMESTAMP(6) WITH LOCAL TIME ZONE" to="timestamp with time zone" path=Tables/BIGCOPY.MEANROWS/Columns/TSLTZ
+time=2026-12-11T14:00:27.153Z level=DEBUG msg="Converting object identifier." from=GUID to=guid path=Tables/BIGCOPY.MEANROWS/Columns/GUID
+time=2026-12-11T14:00:27.153Z level=DEBUG msg="Converting column type." from=RAW(16) to=uuid path=Tables/BIGCOPY.MEANROWS/Columns/GUID
+time=2026-12-11T14:00:27.153Z level=DEBUG msg="Converting object identifier." from=DIGEST to=digest path=Tables/BIGCOPY.MEANROWS/Columns/DIGEST
+time=2026-12-11T14:00:27.153Z level=DEBUG msg="Converting column type." from=RAW(20) to=bytea path=Tables/BIGCOPY.MEANROWS/Columns/DIGEST
+time=2026-12-11T14:00:27.153Z level=DEBUG msg="Regenerating object identifier." from=SYS_C008940 to=meanrows_pkey path=Tables/BIGCOPY.MEANROWS/Keys/SYS_C008940
+time=2026-12-11T14:00:27.153Z level=DEBUG msg="Converting object identifier." from=SMALLROWS to=smallrows path=Tables/BIGCOPY.SMALLROWS
+time=2026-12-11T14:00:27.153Z level=DEBUG msg="Converting object identifier." from=ID to=id path=Tables/BIGCOPY.SMALLROWS/Columns/ID
+time=2026-12-11T14:00:27.153Z level=DEBUG msg="Converting column type." from="NUMBER(18, 0)" to=bigint path=Tables/BIGCOPY.SMALLROWS/Columns/ID
+time=2026-12-11T14:00:27.153Z level=DEBUG msg="Converting object identifier." from=CUSTOMER_ID to=customer_id path=Tables/BIGCOPY.SMALLROWS/Columns/CUSTOMER_ID
+time=2026-12-11T14:00:27.154Z level=DEBUG msg="Converting column type." from="NUMBER(9, 0)" to=integer path=Tables/BIGCOPY.SMALLROWS/Columns/CUSTOMER_ID
+time=2026-12-11T14:00:27.154Z level=DEBUG msg="Converting object identifier." from=STORE_ID to=store_id path=Tables/BIGCOPY.SMALLROWS/Columns/STORE_ID
+time=2026-12-11T14:00:27.154Z level=DEBUG msg="Converting column type." from="NUMBER(4, 0)" to=smallint path=Tables/BIGCOPY.SMALLROWS/Columns/STORE_ID
+time=2026-12-11T14:00:27.154Z level=DEBUG msg="Converting object identifier." from=STATUS to=status path=Tables/BIGCOPY.SMALLROWS/Columns/STATUS
+time=2026-12-11T14:00:27.154Z level=DEBUG msg="Converting column type." from=CHAR(1) to=char(1) path=Tables/BIGCOPY.SMALLROWS/Columns/STATUS
+time=2026-12-11T14:00:27.154Z level=DEBUG msg="Converting object identifier." from=QUANTITY to=quantity path=Tables/BIGCOPY.SMALLROWS/Columns/QUANTITY
+time=2026-12-11T14:00:27.154Z level=DEBUG msg="Converting column type." from="NUMBER(6, 0)" to=integer path=Tables/BIGCOPY.SMALLROWS/Columns/QUANTITY
+time=2026-12-11T14:00:27.154Z level=DEBUG msg="Converting object identifier." from=UNIT_PRICE to=unit_price path=Tables/BIGCOPY.SMALLROWS/Columns/UNIT_PRICE
+time=2026-12-11T14:00:27.154Z level=DEBUG msg="Converting column type." from="NUMBER(10, 2)" to="numeric(10, 2)" path=Tables/BIGCOPY.SMALLROWS/Columns/UNIT_PRICE
+time=2026-12-11T14:00:27.154Z level=DEBUG msg="Converting object identifier." from=AMOUNT to=amount path=Tables/BIGCOPY.SMALLROWS/Columns/AMOUNT
+time=2026-12-11T14:00:27.154Z level=DEBUG msg="Converting column type." from="NUMBER(12, 2)" to="numeric(12, 2)" path=Tables/BIGCOPY.SMALLROWS/Columns/AMOUNT
+time=2026-12-11T14:00:27.154Z level=DEBUG msg="Converting object identifier." from=DISCOUNT to=discount path=Tables/BIGCOPY.SMALLROWS/Columns/DISCOUNT
+time=2026-12-11T14:00:27.154Z level=DEBUG msg="Converting column type." from="NUMBER(5, 4)" to="numeric(5, 4)" path=Tables/BIGCOPY.SMALLROWS/Columns/DISCOUNT
+time=2026-12-11T14:00:27.154Z level=DEBUG msg="Converting object identifier." from=WEIGHT to=weight path=Tables/BIGCOPY.SMALLROWS/Columns/WEIGHT
+time=2026-12-11T14:00:27.154Z level=DEBUG msg="Converting column type." from=BINARY_DOUBLE to="double precision" path=Tables/BIGCOPY.SMALLROWS/Columns/WEIGHT
+time=2026-12-11T14:00:27.154Z level=DEBUG msg="Converting object identifier." from=REFERENCE to=reference path=Tables/BIGCOPY.SMALLROWS/Columns/REFERENCE
+time=2026-12-11T14:00:27.154Z level=DEBUG msg="Converting column type." from=VARCHAR2(20) to=varchar(20) path=Tables/BIGCOPY.SMALLROWS/Columns/REFERENCE
+time=2026-12-11T14:00:27.154Z level=DEBUG msg="Converting object identifier." from=ORDERED to=ordered path=Tables/BIGCOPY.SMALLROWS/Columns/ORDERED
+time=2026-12-11T14:00:27.154Z level=DEBUG msg="Converting column type." from=DATE to=timestamp path=Tables/BIGCOPY.SMALLROWS/Columns/ORDERED
+time=2026-12-11T14:00:27.154Z level=DEBUG msg="Converting object identifier." from=SHIPPED to=shipped path=Tables/BIGCOPY.SMALLROWS/Columns/SHIPPED
+time=2026-12-11T14:00:27.154Z level=DEBUG msg="Converting column type." from=TIMESTAMP(6) to=timestamp path=Tables/BIGCOPY.SMALLROWS/Columns/SHIPPED
+time=2026-12-11T14:00:27.154Z level=DEBUG msg="Regenerating object identifier." from=SYS_C008939 to=smallrows_pkey path=Tables/BIGCOPY.SMALLROWS/Keys/SYS_C008939
+time=2026-12-11T14:00:27.156Z level=INFO msg="Converted catalog for PostgreSQL."
+time=2026-12-11T14:00:27.156Z level=INFO msg="Auditing catalog." driver=oracle catalog=PostgreSQL
+time=2026-12-11T14:00:27.163Z level=DEBUG msg="Databases connections closed." source=4 target=0
+time=2026-12-11T14:00:27.164Z level=INFO msg="Inspection terminated." errs=0 source="Oracle AI Database 26ai Free" version=23.0.0.0.0 online=true
+time=2026-12-11T14:00:27.164Z level=INFO msg="Execute pg_migrate dump to migrate to PostgreSQL."

@@ -1,0 +1,10 @@
+16:04:00 Recreating target database migbench.
+16:04:01 Flushing Oracle buffer cache.
+16:04:02 Running setup.sh.
+16:04:02 Saving image labels in tool.json.
+16:04:02 Running audit.sh.
+  audit: {"exit": 0, "time": 4.20, "mem": 57740, "cpu": "16%"}
+16:04:07 Running migrate.sh.
+  migrate: {"exit": 0, "time": 669.44, "mem": 1585884, "cpu": "80%"}
+16:15:17 Computing fingerprint of migbench.bigcopy.
+16:16:01 Fingerprints differ on 0 controls of 228, see results/runs/credativ/6/fingerprint.diff.

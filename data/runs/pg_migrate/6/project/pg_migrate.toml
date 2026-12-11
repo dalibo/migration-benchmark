@@ -1,0 +1,28 @@
+# PostgreSQL Migrator oracle Configuration
+#
+# See documentation for toml reference
+# https://postgresql-migrator.readthedocs.io/en/latest/references/toml/
+
+# Restrict the scope of the migration to schemas matching one of the pattern.
+#Schemas = ["%"]
+
+[Scores]
+# Attach migration issue id to complexity score.
+#"type: Column" = 0.1
+
+[Convert]
+# Enable identifier lowering.
+#PreserveCase = false
+
+# Enable automatic renaming of all constraints.
+#RenameConstraints = false
+
+# Enable automatic renaming of all indexes.
+#RenameIndexes = false
+
+[Dump]
+# Ignore annotations and perform partial dump.
+#Force = false
+
+# Enable silent drop of zero bytes from text data.
+#StripZeros = false

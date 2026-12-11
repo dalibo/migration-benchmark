@@ -1,0 +1,10 @@
+16:02:03 Recreating target database migbench.
+16:02:05 Flushing Oracle buffer cache.
+16:02:05 Running setup.sh.
+16:02:06 Saving image labels in tool.json.
+16:02:06 Running audit.sh.
+  audit: {"exit": 0, "time": 1.11, "mem": 41256, "cpu": "19%"}
+16:02:08 Running migrate.sh.
+  migrate: {"exit": 0, "time": 66.82, "mem": 134392, "cpu": "131%"}
+16:03:16 Computing fingerprint of migbench.bigcopy.
+16:04:00 Fingerprints match: faithful migration.

@@ -1,0 +1,20 @@
+ Container migbench-pg_migrate-run-7baa501f62e4 Creating 
+ Container migbench-pg_migrate-run-7baa501f62e4 Created 
+time=2026-12-11T14:39:19.281Z level=INFO msg="Auditing catalog." driver=oracle catalog=PostgreSQL
+time=2026-12-11T14:39:19.284Z level=INFO msg="Executing queries in target PostgreSQL."
+time=2026-12-11T14:39:19.285Z level=INFO msg="Create role." path=Roles/bigcopy sn=00001
+time=2026-12-11T14:39:19.285Z level=INFO msg="Create role." path=Roles/pdbadmin sn=00002
+time=2026-12-11T14:39:19.295Z level=INFO msg="Create schema." path=Schemas/bigcopy sn=00003
+time=2026-12-11T14:39:19.297Z level=INFO msg="Create table." path=Tables/bigcopy.bigblobs sn=00004
+time=2026-12-11T14:39:19.297Z level=INFO msg="Create table." path=Tables/bigcopy.bigclobs sn=00005
+time=2026-12-11T14:39:19.297Z level=INFO msg="Create table." path=Tables/bigcopy.smallrows sn=00007
+time=2026-12-11T14:39:19.297Z level=INFO msg="Create table." path=Tables/bigcopy.meanrows sn=00006
+time=2026-12-11T14:39:37.199Z level=INFO msg="Table copied." table=bigcopy.smallrows err=<nil> elapsed=17.89s data=437.6MB batches=63 rows=5000000 rate="279.5K rows/s" sn=10004
+time=2026-12-11T14:39:37.199Z level=INFO msg="Create table key." path=Tables/bigcopy.smallrows/Keys/smallrows_pkey sn=20004
+time=2026-12-11T14:39:52.772Z level=INFO msg="Table copied." table=bigcopy.bigblobs err=<nil> elapsed=33.46s data=2.5GB batches=196 rows=1250 rate="37 rows/s" sn=10001
+time=2026-12-11T14:39:52.772Z level=INFO msg="Create table key." path=Tables/bigcopy.bigblobs/Keys/bigblobs_pkey sn=20001
+time=2026-12-11T14:40:02.718Z level=INFO msg="Table copied." table=bigcopy.meanrows err=<nil> elapsed=43.15s data=1.6GB batches=205 rows=1000000 rate="23.2K rows/s" sn=10003
+time=2026-12-11T14:40:02.719Z level=INFO msg="Create table key." path=Tables/bigcopy.meanrows/Keys/meanrows_pkey sn=20003
+time=2026-12-11T14:40:29.192Z level=INFO msg="Table copied." table=bigcopy.bigclobs err=<nil> elapsed=1m9.88s data=1.6GB batches=197 rows=2000 rate="29 rows/s" sn=10002
+time=2026-12-11T14:40:29.192Z level=INFO msg="Create table key." path=Tables/bigcopy.bigclobs/Keys/bigclobs_pkey sn=20002
+time=2026-12-11T14:40:29.195Z level=INFO msg="Dump completed." elapsed=1m9.91s tasks=31 jobs=4 mem=126.9MB tables=4 copied=6.2GB throughput=90.2MB/s sections=pre,data,post annotations=0

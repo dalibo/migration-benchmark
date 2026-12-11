@@ -1,5 +1,5 @@
 --- results/source-fingerprint.txt	2026-12-10 12:15:27.980149386 +0100
-+++ results/runs/ora2pg/1/postgres.txt	2026-12-11 10:01:44.001508306 +0100
++++ results/runs/ora2pg/1/postgres.txt	2026-12-11 14:37:52.669738911 +0100
 @@ -1,7 +1,7 @@
  bigblobs pk id
  bigblobs rows 1250
