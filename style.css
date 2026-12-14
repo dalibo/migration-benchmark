@@ -81,8 +81,13 @@ main { padding-bottom: 6rem; }
 .tools td:first-child, .tools td:nth-child(2) { width: 1%; }
 .tools .swatch { margin: 0; }
 figure[tabindex] { cursor: zoom-in; }
-.chart-dialog { width: min(42rem, 95vw); border: 1px solid var(--line); border-radius: .5rem; background: var(--bg); color: var(--fg); padding: 1rem 1.5rem 1.5rem; }
+.chart-dialog { width: min(63rem, 95vw); border: 1px solid var(--line); border-radius: .5rem; background: var(--bg); color: var(--fg); padding: 1rem 1.5rem 1.5rem; }
 .chart-dialog::backdrop { background: rgb(0 0 0 / .5); }
 .chart-dialog .close { position: absolute; top: .25rem; right: .5rem; font-size: 1.5rem; line-height: 1; color: var(--muted); background: none; border: 0; cursor: pointer; }
 .chart-dialog figcaption { margin-top: .5rem; }
-.legend { display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; list-style: none; margin: .5rem 0 1rem; padding: 0; }
+.legend { display: flex; flex-wrap: wrap; justify-content: center; gap: .25rem 1.25rem; list-style: none; margin: .5rem 0 1rem; padding: 0; }
+svg .ratio.dim { fill: var(--muted); font-size: 14px; }
+svg .ratio .raw { font-weight: 400; fill: var(--fg); font-size: 17px; }
+.chart-dialog { font-size: 1.25rem; }
+.chart-dialog .swatch { width: .8em; height: .8em; }
+.chart-dialog h2 { margin: 0 1.5rem .5rem; text-align: center; font-size: 1.7rem; border-bottom: 0; }

@@ -266,11 +266,19 @@ const textWidth = (t) => [...t].reduce((w, c) =>
 
 // Dialog with one chart alone, the tool legend under the title: made to be
 // screenshotted.
-function openChart(metric, title, summaries) {
+function openChart(metric, summaries) {
   const legend = el("ul", { class: "legend" }, ...summaries.map((s) =>
-    el("li", {}, el("span", { class: "swatch", style: toolStyle(s.name) }), s.name)));
+    el("li", {}, el("span", { class: "swatch", style: toolStyle(s.name) }), s.name,
+      ...(s.unfaithful ? [el("span", { class: "diverge" }, " *")] : []))));
   const close = el("button", { class: "close", "aria-label": "Close" }, "×");
-  const dialog = el("dialog", { class: "chart-dialog" }, close, title, legend, renderChart(summaries, metric));
+  const dialog = el("dialog", { class: "chart-dialog" }, close,
+    el("h2", {}, (currentPhase === "audit"
+      ? "Audit of a 10 GB Oracle database"
+      : "Migration of a 10 GB Oracle database to PostgreSQL") + ` — ${LABELS[metric]}`),
+    legend,
+    renderChart(summaries, metric, true),
+    ...(summaries.some((s) => s.unfaithful) ? [el("p", { class: "note" },
+      el("span", { class: "diverge" }, "*"), " The result diverges from the source (not faithful): measures are for information and do not compare like with like.")] : []));
   const done = () => { dialog.close(); dialog.remove(); };
   close.addEventListener("click", done);
   // A click on the backdrop targets the dialog itself.
@@ -280,7 +288,7 @@ function openChart(metric, title, summaries) {
   dialog.showModal();
 }
 
-function renderChart(summaries, metric) {
+function renderChart(summaries, metric, withValues = false) {
   const width = 560, left = 8, right = 8, pad = 8, rowH = 46, barH = 22, badgeW = 170;
   const height = pad * 2 + rowH * summaries.length;
   const all = summaries.flatMap((s) =>
@@ -317,21 +325,22 @@ function renderChart(summaries, metric) {
       const lx = Math.max(x(s.median), x(s.max)) + 12;
       root.append(bar, range);
       // The best tool (×1) gets a filled badge, the others a plain label.
-      const star = () => (s.unfaithful ? [svg("tspan", { class: "diverge", dx: 2 }, "*")] : []);
+      const star = () => (s.unfaithful && !withValues ? [svg("tspan", { class: "diverge", dx: 0 }, "* ")] : []);
       if (s.ratio === 1) {
         const txt = fmtValue(s.median, metric);
-        const bx = lx + textWidth(txt) + (s.unfaithful ? 12 : 0) + 10;
+        const bx = lx + textWidth(txt) + (s.unfaithful && !withValues ? 12 : 0) + 10;
         const m = icon("medal", "medal-chart");
         for (const [k, v] of Object.entries({ x: bx + 5, y: cy - 11, width: 22, height: 22 })) m.setAttribute(k, v);
         root.append(svg("text", {
           x: lx, y: cy + 6, class: "ratio", "text-anchor": "start",
-        }, txt, ...star()), svg("circle", {
+        }, ...star(), txt), svg("circle", {
           cx: bx + 16, cy, r: 16, class: "best-badge",
         }), m);
       } else {
         root.append(svg("text", {
-          x: lx, y: cy + 6, class: "ratio factor", "text-anchor": "start",
-        }, fmtRatio(s.ratio, metric), ...star()));
+          x: lx, y: cy + 6, class: withValues ? "ratio factor dim" : "ratio factor", "text-anchor": "start",
+        }, ...star(), ...(withValues ? [svg("tspan", { class: "raw" }, fmtValue(s.median, metric) + "  ")] : []),
+        fmtRatio(s.ratio, metric)));
       }
     }
   });
@@ -448,7 +457,7 @@ function refresh() {
   $("charts").replaceChildren(...CHART_ORDER.filter((m) => metrics.includes(m)).map((m) => {
     const figure = el("figure", { tabindex: 0, title: "Click to isolate this chart" },
       caption(m), renderChart(bestFirst(byMetric[m]), m));
-    const open = () => openChart(m, caption(m), bestFirst(byMetric[m]));
+    const open = () => openChart(m, bestFirst(byMetric[m]));
     figure.addEventListener("click", open);
     figure.addEventListener("keydown", (e) => e.key === "Enter" && open());
     return figure;
