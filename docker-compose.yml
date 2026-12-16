@@ -124,6 +124,19 @@ services:
       - ./secrets/oracle-password:/run/secrets/oracle-password:ro
     working_dir: /work
 
+  sling:
+    profiles: ["tools"]
+    image: migbench/sling
+    build:
+      context: tools/sling
+      args:
+        VERSION: "1.6.9"
+    volumes:
+      - .:/migbench:ro
+      - ./tools/sling:/migtool:ro
+      - ./secrets/oracle-password:/run/secrets/oracle-password:ro
+    working_dir: /work
+
 secrets:
   oracle-password:
     file: secrets/oracle-password

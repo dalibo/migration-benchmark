@@ -2,8 +2,13 @@
 
 Benchmark comparing Oracle to PostgreSQL migration tools:
 [ora2pg](https://ora2pg.darold.net/),
-[credativ-pg-migrator](https://github.com/credativ/credativ-pg-migrator) and
-PostgreSQL Migrator.
+[credativ-pg-migrator](https://github.com/credativ/credativ-pg-migrator),
+PostgreSQL Migrator, [Apache Hop](https://hop.apache.org) and
+[Sling CLI](https://github.com/slingdata-io/sling-cli).
+
+Apache Hop and Sling copy data only: they have no audit. Sling runs without
+token: tables are copied one at a time, primary keys are declared by hand and
+`NOT NULL` constraints are lost.
 
 Each tool migrates the same Oracle dataset (`BIGCOPY.BIG*`) to PostgreSQL; we
 measure time, resource usage, errors and fidelity of the result.
@@ -24,7 +29,7 @@ measure time, resource usage, errors and fidelity of the result.
 
 - Start databases: `docker compose up -d --wait`
 - Generate dataset: `bin/dataset.sh`
-- Build tools images: `docker compose build ora2pg credativ pg_migrate`
+- Build tools images: `docker compose build ora2pg credativ pg_migrate hop sling`
 - Run benchmark: `bin/benchmark.sh`
 
 `results/` holds all results.
