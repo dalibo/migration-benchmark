@@ -111,6 +111,19 @@ services:
       - ./secrets/oracle-password:/run/secrets/oracle-password:ro
     working_dir: /work
 
+  hop:
+    profiles: ["tools"]
+    image: migbench/hop
+    build:
+      context: tools/hop
+      args:
+        VERSION: "2.20.0"
+    volumes:
+      - .:/migbench:ro
+      - ./tools/hop:/migtool:ro
+      - ./secrets/oracle-password:/run/secrets/oracle-password:ro
+    working_dir: /work
+
 secrets:
   oracle-password:
     file: secrets/oracle-password
