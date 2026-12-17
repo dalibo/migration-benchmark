@@ -137,6 +137,19 @@ services:
       - ./secrets/oracle-password:/run/secrets/oracle-password:ro
     working_dir: /work
 
+  seatunnel:
+    profiles: ["tools"]
+    image: migbench/seatunnel
+    build:
+      context: tools/seatunnel
+      args:
+        VERSION: "3.1.0"
+    volumes:
+      - .:/migbench:ro
+      - ./tools/seatunnel:/migtool:ro
+      - ./secrets/oracle-password:/run/secrets/oracle-password:ro
+    working_dir: /work
+
 secrets:
   oracle-password:
     file: secrets/oracle-password
