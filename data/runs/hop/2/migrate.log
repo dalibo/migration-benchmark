@@ -1,0 +1,58 @@
+ Container migbench-hop-run-91891fdb9fdc Creating 
+ Container migbench-hop-run-91891fdb9fdc Created 
+Creating new default Hop configuration file: /work/project/config/hop-config.json
+2026/12/16 16:00:05 - HopRun - Starting workflow: /migtool/copy.hwf
+2026/12/16 16:00:05 - copy - Start of workflow execution
+2026/12/16 16:00:05 - copy - Starting action [start]
+2026/12/16 16:00:05 - copy - Finished action [start] (result=[true])
+2026/12/16 16:00:05 - copy - Starting action [smallrows]
+2026/12/16 16:00:05 - smallrows - Using run configuration [local]
+2026/12/16 16:00:05 - smallrows - Executing this pipeline using the Local Pipeline Engine with run configuration 'local'
+2026/12/16 16:00:05 - smallrows - Execution started for pipeline [smallrows]
+2026/12/16 16:00:06 - copy.0 - Detect client_encoding: UTF8
+2026/12/16 16:00:06 - copy.0 - Launching command: COPY bigcopy.smallrows ( id, customer_id, store_id, status, quantity, unit_price, amount, discount, weight, reference, ordered, shipped )  FROM STDIN WITH CSV DELIMITER AS ',' QUOTE AS '"';
+2026/12/16 16:00:20 - read.0 - Finished reading query, closing connection.
+2026/12/16 16:00:20 - read.0 - Finished processing (I=5000000, O=0, R=0, W=5000000, U=0, E=0)
+2026/12/16 16:00:20 - copy.0 - Finished processing (I=0, O=5000000, R=5000000, W=5000000, U=0, E=0)
+2026/12/16 16:00:20 - smallrows - Pipeline duration : 15.53 seconds [ 15.530" ]
+2026/12/16 16:00:20 - smallrows - Execution finished on a local pipeline engine with run configuration 'local'
+2026/12/16 16:00:20 - copy - Finished action [smallrows] (result=[true])
+2026/12/16 16:00:20 - copy - Starting action [meanrows]
+2026/12/16 16:00:20 - meanrows - Using run configuration [local]
+2026/12/16 16:00:20 - meanrows - Executing this pipeline using the Local Pipeline Engine with run configuration 'local'
+2026/12/16 16:00:20 - meanrows - Execution started for pipeline [meanrows]
+2026/12/16 16:00:21 - copy.0 - Detect client_encoding: UTF8
+2026/12/16 16:00:21 - copy.0 - Launching command: COPY bigcopy.meanrows ( id, n_small, n_int, n_big, n_integer, n_bare, n_dec, n_flag, bf, bd, fl, yesno, code, label, "name", email, address, descr, bigstr0, bigstr1, note, d, ts, ts3, tstz, tsltz, guid, digest )  FROM STDIN WITH CSV DELIMITER AS ',' QUOTE AS '"';
+2026/12/16 16:00:53 - read.0 - Finished reading query, closing connection.
+2026/12/16 16:00:53 - read.0 - Finished processing (I=1000000, O=0, R=0, W=1000000, U=0, E=0)
+2026/12/16 16:00:53 - copy.0 - Finished processing (I=0, O=1000000, R=1000000, W=1000000, U=0, E=0)
+2026/12/16 16:00:53 - meanrows - Pipeline duration : 32.764 seconds [ 32.764" ]
+2026/12/16 16:00:53 - meanrows - Execution finished on a local pipeline engine with run configuration 'local'
+2026/12/16 16:00:53 - copy - Finished action [meanrows] (result=[true])
+2026/12/16 16:00:53 - copy - Starting action [bigblobs]
+2026/12/16 16:00:53 - bigblobs - Using run configuration [lob]
+2026/12/16 16:00:53 - bigblobs - Executing this pipeline using the Local Pipeline Engine with run configuration 'lob'
+2026/12/16 16:00:53 - bigblobs - Execution started for pipeline [bigblobs]
+2026/12/16 16:00:54 - copy.0 - Detect client_encoding: UTF8
+2026/12/16 16:00:54 - copy.0 - Launching command: COPY bigcopy.bigblobs ( id, "name", mime_type, created, content_size, content )  FROM STDIN WITH CSV DELIMITER AS ',' QUOTE AS '"';
+2026/12/16 16:01:26 - read.0 - Finished reading query, closing connection.
+2026/12/16 16:01:26 - read.0 - Finished processing (I=1250, O=0, R=0, W=1250, U=0, E=0)
+2026/12/16 16:01:27 - copy.0 - Finished processing (I=0, O=1250, R=1250, W=1250, U=0, E=0)
+2026/12/16 16:01:27 - bigblobs - Pipeline duration : 33.764 seconds [ 33.764" ]
+2026/12/16 16:01:27 - bigblobs - Execution finished on a local pipeline engine with run configuration 'lob'
+2026/12/16 16:01:27 - copy - Finished action [bigblobs] (result=[true])
+2026/12/16 16:01:27 - copy - Starting action [bigclobs]
+2026/12/16 16:01:27 - bigclobs - Using run configuration [lob]
+2026/12/16 16:01:27 - bigclobs - Executing this pipeline using the Local Pipeline Engine with run configuration 'lob'
+2026/12/16 16:01:27 - bigclobs - Execution started for pipeline [bigclobs]
+2026/12/16 16:01:27 - copy.0 - Detect client_encoding: UTF8
+2026/12/16 16:01:27 - copy.0 - Launching command: COPY bigcopy.bigclobs ( id, body )  FROM STDIN WITH CSV DELIMITER AS ',' QUOTE AS '"';
+2026/12/16 16:02:19 - read.0 - Finished reading query, closing connection.
+2026/12/16 16:02:19 - read.0 - Finished processing (I=2000, O=0, R=0, W=2000, U=0, E=0)
+2026/12/16 16:02:20 - copy.0 - Finished processing (I=0, O=2000, R=2000, W=2000, U=0, E=0)
+2026/12/16 16:02:20 - bigclobs - Pipeline duration : 53.174 seconds [ 53.174" ]
+2026/12/16 16:02:20 - bigclobs - Execution finished on a local pipeline engine with run configuration 'lob'
+2026/12/16 16:02:20 - copy - Finished action [bigclobs] (result=[true])
+2026/12/16 16:02:20 - copy - Workflow execution finished
+2026/12/16 16:02:20 - copy - Workflow duration : 135.348 seconds [  2' 15.348" ]
+HopRun exit.

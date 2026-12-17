@@ -1,0 +1,6 @@
+{
+  "org.opencontainers.image.description": "Sling CLI for migbench",
+  "org.opencontainers.image.source": "https://github.com/slingdata-io/sling-cli",
+  "org.opencontainers.image.title": "migbench sling",
+  "org.opencontainers.image.version": "1.6.9"
+}

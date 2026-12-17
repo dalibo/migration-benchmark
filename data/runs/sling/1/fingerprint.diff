@@ -1,0 +1,127 @@
+--- results/source-fingerprint.txt	2026-12-10 12:15:27.980149386 +0100
++++ results/runs/sling/1/postgres.txt	2026-12-16 16:59:55.793974348 +0100
+@@ -2,17 +2,17 @@
+ bigblobs rows 1250
+ bigblobs.content hash 748458532601279138389
+ bigblobs.content length 2695292491
+-bigblobs.content notnull true
++bigblobs.content notnull false
+ bigblobs.content nulls 0
+ bigblobs.content_size avg 2156233.9928
+ bigblobs.content_size max 65949940
+ bigblobs.content_size min 524742
+-bigblobs.content_size notnull true
++bigblobs.content_size notnull false
+ bigblobs.content_size nulls 0
+ bigblobs.created hash 693799457421953784723
+ bigblobs.created max 2023-09-09T04:05:49.000000
+ bigblobs.created min 2010-01-03T01:51:39.000000
+-bigblobs.created notnull true
++bigblobs.created notnull false
+ bigblobs.created nulls 0
+ bigblobs.id avg 625.5
+ bigblobs.id max 1250
+@@ -21,16 +21,16 @@
+ bigblobs.id nulls 0
+ bigblobs.mime_type hash 713043511345179889877
+ bigblobs.mime_type length 13620
+-bigblobs.mime_type notnull true
++bigblobs.mime_type notnull false
+ bigblobs.mime_type nulls 0
+ bigblobs.name hash 730169126128835924435
+ bigblobs.name length 20161
+-bigblobs.name notnull true
++bigblobs.name notnull false
+ bigblobs.name nulls 0
+ bigclobs pk id
+ bigclobs rows 2000
+ bigclobs.body hash 1112144964072719339916
+-bigclobs.body notnull true
++bigclobs.body notnull false
+ bigclobs.body nulls 0
+ bigclobs.id avg 1000.5
+ bigclobs.id max 2000
+@@ -61,8 +61,8 @@
+ meanrows.bigstr1 length 401751538
+ meanrows.bigstr1 notnull false
+ meanrows.bigstr1 nulls 800000
+-meanrows.code hash 576376777810834529638985
+-meanrows.code length 4889000
++meanrows.code hash 576023756701765015461391
++meanrows.code length 10000000
+ meanrows.code notnull false
+ meanrows.code nulls 0
+ meanrows.d hash 577325436375409069449772
+@@ -82,7 +82,7 @@
+ meanrows.email length 20888711
+ meanrows.email notnull false
+ meanrows.email nulls 0
+-meanrows.fl avg 500.462
++meanrows.fl avg 500.461866
+ meanrows.fl max 999.998
+ meanrows.fl min 0.003
+ meanrows.fl notnull false
+@@ -140,6 +140,7 @@
+ meanrows.name notnull false
+ meanrows.name nulls 58823
+ meanrows.note hash 115434294692151185952416
++meanrows.note length 200864512
+ meanrows.note notnull false
+ meanrows.note nulls 800000
+ meanrows.ts hash 576566112317940892270826
+@@ -171,12 +172,12 @@
+ smallrows.amount avg 5248.937915
+ smallrows.amount max 19999.8
+ smallrows.amount min 0
+-smallrows.amount notnull true
++smallrows.amount notnull false
+ smallrows.amount nulls 0
+ smallrows.customer_id avg 499935.533456
+ smallrows.customer_id max 999999
+ smallrows.customer_id min 1
+-smallrows.customer_id notnull true
++smallrows.customer_id notnull false
+ smallrows.customer_id nulls 0
+ smallrows.discount avg 0.249955
+ smallrows.discount max 0.5
+@@ -191,16 +192,16 @@
+ smallrows.ordered hash 2882838828276682578836053
+ smallrows.ordered max 2023-09-10T18:52:20.000000
+ smallrows.ordered min 2010-01-01T00:00:46.000000
+-smallrows.ordered notnull true
++smallrows.ordered notnull false
+ smallrows.ordered nulls 0
+ smallrows.quantity avg 10.5
+ smallrows.quantity max 20
+ smallrows.quantity min 1
+-smallrows.quantity notnull true
++smallrows.quantity notnull false
+ smallrows.quantity nulls 0
+ smallrows.reference hash 2883036180728405777103682
+ smallrows.reference length 70000000
+-smallrows.reference notnull true
++smallrows.reference notnull false
+ smallrows.reference nulls 0
+ smallrows.shipped hash 2307810287086862031766989
+ smallrows.shipped max 2023-09-21T10:35:40.019000
+@@ -209,17 +210,17 @@
+ smallrows.shipped nulls 998553
+ smallrows.status hash 2882593664335403333649756
+ smallrows.status length 5000000
+-smallrows.status notnull true
++smallrows.status notnull false
+ smallrows.status nulls 0
+ smallrows.store_id avg 250.5
+ smallrows.store_id max 500
+ smallrows.store_id min 1
+-smallrows.store_id notnull true
++smallrows.store_id notnull false
+ smallrows.store_id nulls 0
+ smallrows.unit_price avg 499.895328
+ smallrows.unit_price max 999.99
+ smallrows.unit_price min 0
+-smallrows.unit_price notnull true
++smallrows.unit_price notnull false
+ smallrows.unit_price nulls 0
+ smallrows.weight avg 500.006
+ smallrows.weight max 999.999

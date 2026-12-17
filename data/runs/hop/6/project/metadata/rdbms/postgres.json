@@ -1,0 +1,15 @@
+{
+  "name": "postgres",
+  "rdbms": {
+    "POSTGRESQL": {
+      "pluginId": "POSTGRESQL",
+      "accessType": 0,
+      "hostname": "postgres",
+      "port": "5432",
+      "databaseName": "migbench",
+      "username": "postgres",
+      "password": "",
+      "attributes": {}
+    }
+  }
+}

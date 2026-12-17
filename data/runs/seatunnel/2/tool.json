@@ -1,0 +1,6 @@
+{
+  "org.opencontainers.image.description": "Apache SeaTunnel for migbench",
+  "org.opencontainers.image.source": "https://seatunnel.apache.org",
+  "org.opencontainers.image.title": "migbench seatunnel",
+  "org.opencontainers.image.version": "3.1.0"
+}

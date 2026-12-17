@@ -1,0 +1,6 @@
+{
+  "org.opencontainers.image.description": "Apache Hop for migbench",
+  "org.opencontainers.image.source": "https://hop.apache.org",
+  "org.opencontainers.image.title": "migbench hop",
+  "org.opencontainers.image.version": "2.20.0"
+}

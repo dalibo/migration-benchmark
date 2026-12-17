@@ -1,0 +1,25 @@
+{
+  "source": "ORACLE",
+  "target": "POSTGRES",
+  "defaults": {
+    "mode": "full-refresh",
+    "object": "bigcopy.{stream_table_lower}",
+    "primary_key": [
+      "ID"
+    ],
+    "target_options": {
+      "column_casing": "snake",
+      "table_keys": {
+        "primary": [
+          "id"
+        ]
+      }
+    }
+  },
+  "streams": {
+    "BIGCOPY.BIGBLOBS": {},
+    "BIGCOPY.BIGCLOBS": {},
+    "BIGCOPY.MEANROWS": {},
+    "BIGCOPY.SMALLROWS": {}
+  }
+}

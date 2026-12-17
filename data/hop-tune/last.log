@@ -1,0 +1,13 @@
+ Container migbench-hop-run-eb27eea78b7d Creating 
+ Container migbench-hop-run-eb27eea78b7d Created 
+2026/12/16 13:44:05 - HopRun - Starting pipeline: /work/variants/smallrows.hpl
+2026/12/16 13:44:05 - smallrows - Executing this pipeline using the Local Pipeline Engine with run configuration 'local'
+2026/12/16 13:44:05 - smallrows - Execution started for pipeline [smallrows]
+2026/12/16 13:44:06 - copy1.0 - Detect client_encoding: UTF8
+2026/12/16 13:44:06 - copy0.0 - Detect client_encoding: UTF8
+2026/12/16 13:44:06 - copy3.0 - Detect client_encoding: UTF8
+2026/12/16 13:44:06 - copy2.0 - Detect client_encoding: UTF8
+2026/12/16 13:44:06 - copy2.0 - Launching command: COPY bigcopy.smallrows ( id, customer_id, store_id, status, quantity, unit_price, amount, discount, weight, reference, ordered, shipped )  FROM STDIN WITH CSV DELIMITER AS ',' QUOTE AS '"';
+2026/12/16 13:44:06 - copy1.0 - Launching command: COPY bigcopy.smallrows ( id, customer_id, store_id, status, quantity, unit_price, amount, discount, weight, reference, ordered, shipped )  FROM STDIN WITH CSV DELIMITER AS ',' QUOTE AS '"';
+2026/12/16 13:44:06 - copy0.0 - Launching command: COPY bigcopy.smallrows ( id, customer_id, store_id, status, quantity, unit_price, amount, discount, weight, reference, ordered, shipped )  FROM STDIN WITH CSV DELIMITER AS ',' QUOTE AS '"';
+2026/12/16 13:44:06 - copy3.0 - Launching command: COPY bigcopy.smallrows ( id, customer_id, store_id, status, quantity, unit_price, amount, discount, weight, reference, ordered, shipped )  FROM STDIN WITH CSV DELIMITER AS ',' QUOTE AS '"';

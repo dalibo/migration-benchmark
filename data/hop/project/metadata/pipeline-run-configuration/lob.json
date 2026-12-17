@@ -1,0 +1,9 @@
+{
+  "name": "lob",
+  "engineRunConfiguration": {
+    "Local": {
+      "rowset_size": "20"
+    }
+  },
+  "configurationVariables": []
+}

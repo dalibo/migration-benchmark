@@ -1,20 +1,20 @@
- Container migbench-pg_migrate-run-8cd4597485c0 Creating 
- Container migbench-pg_migrate-run-8cd4597485c0 Created 
-time=2026-12-11T13:37:54.843Z level=INFO msg="Inspecting source database." driver=oracle
-time=2026-12-11T13:37:54.843Z level=INFO msg="This may take some time."
-time=2026-12-11T13:37:55.035Z level=INFO msg="Inspected metadata." database=FREEPDB1 software="Oracle AI Database 26ai Free" version=23.26.4.0.0
-time=2026-12-11T13:37:55.124Z level=INFO msg="Found roles." count=2
-time=2026-12-11T13:37:56.905Z level=INFO msg="Found tables." count=4
-time=2026-12-11T13:37:59.418Z level=INFO msg="Found tables keys." count=4
-time=2026-12-11T13:38:02.371Z level=INFO msg="Inspected schema." name=BIGCOPY
-time=2026-12-11T13:38:02.371Z level=INFO msg="Collecting statistics, this may take a while..."
-time=2026-12-11T13:38:02.558Z level=INFO msg="Collected database statistics." size=9.5GB err=<nil>
-time=2026-12-11T13:38:04.224Z level=INFO msg="Collected tables statistics." count=4 missing=0 err=<nil>
-time=2026-12-11T13:38:04.242Z level=INFO msg="Collected columns statistics." err=<nil>
-time=2026-12-11T13:38:04.243Z level=INFO msg="All statistics collected." size=9.5GB
-time=2026-12-11T13:38:04.248Z level=INFO msg="Auditing catalog." driver=oracle catalog=Oracle
-time=2026-12-11T13:38:04.248Z level=INFO msg="Catalog audited."
-time=2026-12-11T13:38:04.328Z level=INFO msg="Converted catalog for PostgreSQL."
-time=2026-12-11T13:38:04.328Z level=INFO msg="Auditing catalog." driver=oracle catalog=PostgreSQL
-time=2026-12-11T13:38:04.338Z level=INFO msg="Inspection terminated." errs=0 source="Oracle AI Database 26ai Free" version=23.0.0.0.0 online=true
-time=2026-12-11T13:38:04.339Z level=INFO msg="Execute pg_migrate dump to migrate to PostgreSQL."
+ Container migbench-pg_migrate-run-654d78092584 Creating 
+ Container migbench-pg_migrate-run-654d78092584 Created 
+time=2026-12-16T15:49:19.254Z level=INFO msg="Inspecting source database." driver=oracle
+time=2026-12-16T15:49:19.254Z level=INFO msg="This may take some time."
+time=2026-12-16T15:49:19.387Z level=INFO msg="Inspected metadata." database=FREEPDB1 software="Oracle AI Database 26ai Free" version=23.26.4.0.0
+time=2026-12-16T15:49:19.459Z level=INFO msg="Found roles." count=2
+time=2026-12-16T15:49:21.340Z level=INFO msg="Found tables." count=4
+time=2026-12-16T15:49:23.774Z level=INFO msg="Found tables keys." count=4
+time=2026-12-16T15:49:27.065Z level=INFO msg="Inspected schema." name=BIGCOPY
+time=2026-12-16T15:49:27.065Z level=INFO msg="Collecting statistics, this may take a while..."
+time=2026-12-16T15:49:27.263Z level=INFO msg="Collected database statistics." size=9.5GB err=<nil>
+time=2026-12-16T15:49:28.958Z level=INFO msg="Collected tables statistics." count=4 missing=0 err=<nil>
+time=2026-12-16T15:49:29.016Z level=INFO msg="Collected columns statistics." err=<nil>
+time=2026-12-16T15:49:29.016Z level=INFO msg="All statistics collected." size=9.5GB
+time=2026-12-16T15:49:29.022Z level=INFO msg="Auditing catalog." driver=oracle catalog=Oracle
+time=2026-12-16T15:49:29.022Z level=INFO msg="Catalog audited."
+time=2026-12-16T15:49:29.110Z level=INFO msg="Converted catalog for PostgreSQL."
+time=2026-12-16T15:49:29.110Z level=INFO msg="Auditing catalog." driver=oracle catalog=PostgreSQL
+time=2026-12-16T15:49:29.121Z level=INFO msg="Inspection terminated." errs=0 source="Oracle AI Database 26ai Free" version=23.0.0.0.0 online=true
+time=2026-12-16T15:49:29.121Z level=INFO msg="Execute pg_migrate dump to migrate to PostgreSQL."

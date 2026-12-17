@@ -1,0 +1,9 @@
+16:51:24 Recreating target database migbench.
+16:51:26 Flushing Oracle buffer cache.
+16:51:26 Running setup.sh.
+16:51:26 Saving image labels in tool.json.
+16:51:27 Running audit.sh.
+16:51:27 Running migrate.sh.
+  migrate: {"exit": 0, "time": 169.66, "mem": 4580496, "cpu": "153%"}
+16:54:18 Computing fingerprint of migbench.bigcopy.
+16:55:02 Fingerprints differ on 0 controls of 228, see results/runs/seatunnel/1/fingerprint.diff.

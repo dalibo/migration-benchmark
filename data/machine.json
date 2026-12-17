@@ -7,7 +7,7 @@
     "threads": 16,
     "max_mhz": 1700.0000
   },
-  "memory_bytes": 32838815744,
+  "memory_bytes": 32838803456,
   "disk": {
     "model": "CT1000E100SSD8",
     "encrypted": false,
@@ -15,8 +15,8 @@
     "ssd": true
   },
   "kernel": {
-    "release": "6.12.117+deb13-amd64",
-    "version": "#1 SMP PREEMPT_DYNAMIC Debian 6.12.117-1 (2026-11-12)",
+    "release": "6.12.121+deb13-amd64",
+    "version": "#1 SMP PREEMPT_DYNAMIC Debian 6.12.121-1 (2026-12-06)",
     "os": "Debian GNU/Linux 13 (trixie)"
   }
 }

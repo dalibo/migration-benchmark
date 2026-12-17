@@ -1,0 +1,18 @@
+{
+  "name": "oracle_lob4",
+  "rdbms": {
+    "ORACLE": {
+      "pluginId": "ORACLE",
+      "accessType": 0,
+      "hostname": "oracle",
+      "port": "1521",
+      "databaseName": "/FREEPDB1",
+      "username": "BIGCOPY",
+      "password": "M1gB3nch",
+      "attributes": {
+        "EXTRA_OPTION_ORACLE.defaultRowPrefetch": "20",
+        "EXTRA_OPTION_ORACLE.oracle.jdbc.defaultLobPrefetchSize": "4194304"
+      }
+    }
+  }
+}

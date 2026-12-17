@@ -1,0 +1,9 @@
+{
+  "name": "local",
+  "engineRunConfiguration": {
+    "Local": {
+      "rowset_size": "10000"
+    }
+  },
+  "configurationVariables": []
+}

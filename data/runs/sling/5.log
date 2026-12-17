@@ -1,0 +1,9 @@
+18:44:45 Recreating target database migbench.
+18:44:47 Flushing Oracle buffer cache.
+18:44:47 Running setup.sh.
+18:44:47 Saving image labels in tool.json.
+18:44:48 Running audit.sh.
+18:44:48 Running migrate.sh.
+  migrate: {"exit": 0, "time": 248.23, "mem": 7789356, "cpu": "100%"}
+18:48:57 Computing fingerprint of migbench.bigcopy.
+18:49:42 Fingerprints differ on 0 controls of 228, see results/runs/sling/5/fingerprint.diff.

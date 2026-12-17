@@ -1,0 +1,51 @@
+ Container migbench-sling-run-f2f0a6e7ed3b Creating 
+ Container migbench-sling-run-f2f0a6e7ed3b Created 
+[90m5:44PM[0m [32mINF[0m [36mSling CLI | https://slingdata.io[0m
+[90m5:44PM[0m [32mINF[0m Sling Replication [4 streams] | ORACLE -> POSTGRES
+
+[90m5:44PM[0m [32mINF[0m [1 / 4] running stream [34mBIGCOPY.BIGBLOBS[0m
+[90m5:44PM[0m [32mINF[0m connecting to source database (oracle)
+[90m5:44PM[0m [32mINF[0m connecting to target database (postgres)
+[90m5:44PM[0m [32mINF[0m reading from source database
+[90m5:44PM[0m [32mINF[0m writing to target database [mode: full-refresh]
+[90m5:44PM[0m [32mINF[0m created table "bigcopy"."bigblobs_tmp"
+[90m5:44PM[0m [32mINF[0m streaming data
+[90m5:45PM[0m [32mINF[0m created table "bigcopy"."bigblobs"
+[90m5:45PM[0m [32mINF[0m inserted 1250 rows into "bigcopy"."bigblobs" in 50 secs [25 r/s] [2.7 GB]
+[90m5:45PM[0m [32mINF[0m execution succeeded
+
+[90m5:45PM[0m [32mINF[0m [2 / 4] running stream [34mBIGCOPY.BIGCLOBS[0m
+[90m5:45PM[0m [32mINF[0m connecting to source database (oracle)
+[90m5:45PM[0m [32mINF[0m connecting to target database (postgres)
+[90m5:45PM[0m [32mINF[0m reading from source database
+[90m5:45PM[0m [32mINF[0m writing to target database [mode: full-refresh]
+[90m5:45PM[0m [32mINF[0m created table "bigcopy"."bigclobs_tmp"
+[90m5:45PM[0m [32mINF[0m streaming data
+[90m5:46PM[0m [32mINF[0m created table "bigcopy"."bigclobs"
+[90m5:46PM[0m [32mINF[0m inserted 2000 rows into "bigcopy"."bigclobs" in 56 secs [36 r/s] [1.8 GB]
+[90m5:46PM[0m [32mINF[0m execution succeeded
+
+[90m5:46PM[0m [32mINF[0m [3 / 4] running stream [34mBIGCOPY.MEANROWS[0m
+[90m5:46PM[0m [32mINF[0m connecting to source database (oracle)
+[90m5:46PM[0m [32mINF[0m connecting to target database (postgres)
+[90m5:46PM[0m [32mINF[0m reading from source database
+[90m5:46PM[0m [32mINF[0m writing to target database [mode: full-refresh]
+[90m5:46PM[0m [32mINF[0m created table "bigcopy"."meanrows_tmp"
+[90m5:46PM[0m [32mINF[0m streaming data
+[90m5:47PM[0m [32mINF[0m created table "bigcopy"."meanrows"
+[90m5:47PM[0m [32mINF[0m inserted 1000000 rows into "bigcopy"."meanrows" in 53 secs [18,767 r/s] [1.8 GB]
+[90m5:47PM[0m [32mINF[0m execution succeeded
+
+[90m5:47PM[0m [32mINF[0m [4 / 4] running stream [34mBIGCOPY.SMALLROWS[0m
+[90m5:47PM[0m [32mINF[0m connecting to source database (oracle)
+[90m5:47PM[0m [32mINF[0m connecting to target database (postgres)
+[90m5:47PM[0m [32mINF[0m reading from source database
+[90m5:47PM[0m [32mINF[0m writing to target database [mode: full-refresh]
+[90m5:47PM[0m [32mINF[0m created table "bigcopy"."smallrows_tmp"
+[90m5:47PM[0m [32mINF[0m streaming data
+[90m5:48PM[0m [32mINF[0m created table "bigcopy"."smallrows"
+[90m5:48PM[0m [32mINF[0m inserted 5000000 rows into "bigcopy"."smallrows" in 86 secs [57,630 r/s] [593 MB]
+[90m5:48PM[0m [32mINF[0m execution succeeded
+
+[90m5:48PM[0m [32mINF[0m Sling Replication Completed in 4m 7s | ORACLE -> POSTGRES | [32m4 Successes[0m | [32m0 Failures[0m
+
