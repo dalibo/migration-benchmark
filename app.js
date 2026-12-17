@@ -455,8 +455,11 @@ function refresh() {
   $("phase-intro").textContent = PHASE_INTRO[phase];
   const metrics = metricsFor(phase);
   if (phase !== "migrate" && sortKey === "faithful") sortKey = "time";
+  // A tool without this phase (no audit, say) has no measure: leave it out.
+  const tools = Object.entries(current.tools)
+    .filter(([, tool]) => tool.runs.some((r) => r[phase]));
   const byMetric = Object.fromEntries(metrics.map((m) => [m,
-    addRatios(Object.entries(current.tools)
+    addRatios(tools
       .map(([name, tool]) => summarize(name, tool, phase, m)), m)]));
   // Charts: duration and throughput first, then memory and CPU.
   const CHART_ORDER = ["time", "rate", "mem", "cpu"];
