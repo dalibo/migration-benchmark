@@ -70,6 +70,9 @@ const BRAND_COLORS = {
   pg_migrate: "#5C5CFF",
   ora2pg: "var(--ora2pg)",
   credativ: "#e20613", // red of the credativ logo
+  hop: "rgb(13, 111, 116)",
+  seatunnel: "#4e98b5", // main color of the SeaTunnel logo
+  sling: "#2174ea", // blue of the Sling logo
 };
 const OUTLINED = new Set(["ora2pg"]);
 
@@ -93,11 +96,14 @@ const metricsFor = (phase) =>
 const UNITS = { time: "s", mem: "MB", cpu: "%", rate: "rows/s" };
 const LABELS = { time: "Duration", mem: "Peak memory", cpu: "CPU", rate: "Throughput" };
 // Logos in img/, taken from each project's site.
-const TOOL_ICONS = new Set(["ora2pg", "credativ", "pg_migrate"]);
+const TOOL_ICONS = new Set(["ora2pg", "credativ", "pg_migrate", "hop", "sling", "seatunnel"]);
 const TOOL_URLS = {
   ora2pg: "https://ora2pg.darold.net/",
   credativ: "https://github.com/credativ/credativ-pg-migrator",
   pg_migrate: "https://postgresql-migrator.readthedocs.io",
+  hop: "https://hop.apache.org",
+  sling: "https://github.com/slingdata-io/sling-cli",
+  seatunnel: "https://seatunnel.apache.org",
 };
 const HIGHER_IS_BETTER = { rate: true };
 // Ratio to the reference, the best tool for the metric (smallest, or greatest
@@ -289,7 +295,7 @@ function openChart(metric, summaries) {
 }
 
 function renderChart(summaries, metric, withValues = false) {
-  const width = 560, left = 8, right = 8, pad = 8, rowH = 46, barH = 22, badgeW = 170;
+  const width = 560, left = 92, right = 8, pad = 8, rowH = 46, barH = 22, badgeW = 170;
   const height = pad * 2 + rowH * summaries.length;
   const all = summaries.flatMap((s) =>
     s.points.map((p) => p.v).filter((v) => v != null));
@@ -307,6 +313,7 @@ function renderChart(summaries, metric, withValues = false) {
 
   summaries.forEach((s, i) => {
     const cy = pad + rowH * i + rowH / 2;
+    root.append(svg("text", { x: left - 8, y: cy + 5, class: s.ratio === 1 ? "tool-name best" : "tool-name", "text-anchor": "end" }, s.name));
     if (s.median != null) {
       const bar = svg("rect", {
         x: base, y: cy - barH / 2, width: Math.max(1, x(s.median) - base),

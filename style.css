@@ -91,3 +91,5 @@ svg .ratio .raw { font-weight: 400; fill: var(--fg); font-size: 17px; }
 .chart-dialog { font-size: 1.25rem; }
 .chart-dialog .swatch { width: .8em; height: .8em; }
 .chart-dialog h2 { margin: 0 1.5rem .5rem; text-align: center; font-size: 1.7rem; border-bottom: 0; }
+svg .tool-name { fill: var(--muted); font-size: 14px; }
+svg .tool-name.best { fill: var(--fg); font-weight: 700; }
